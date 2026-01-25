@@ -1,0 +1,50 @@
+{
+  "name": "@sf-bot/rag-loader",
+  "version": "0.0.1",
+  "description": "Lazy-loading RAG utilities for fetching and caching chunks from GitHub data repos",
+  "author": "City of San Francisco <opensource@sfgov.org>",
+  "license": "MIT",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+  },
+  "scripts": {
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "lint": "eslint . --fix",
+    "test": "jest",
+    "test:watch": "jest --watch"
+  },
+  "keywords": [
+    "rag",
+    "lazy-loading",
+    "github",
+    "chunks",
+    "shards",
+    "embeddings",
+    "postgresql"
+  ],
+  "dependencies": {
+    "pg": "^8.0.0"
+  },
+  "devDependencies": {
+    "@types/pg": "^8.0.0",
+    "makage": "0.1.9"
+  },
+  "peerDependencies": {
+    "pg": "^8.0.0"
+  }
+}
