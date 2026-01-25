@@ -1,0 +1,66 @@
+{
+  "name": "@sf-rag/graphile-test",
+  "version": "0.0.1",
+  "description": "PostGraphile v5 Testing Utilities - GraphQL integration testing with isolated databases",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./utils": {
+      "import": "./dist/utils.js",
+      "require": "./dist/utils.js",
+      "types": "./dist/utils.d.ts"
+    }
+  },
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "echo 'No tests'"
+  },
+  "keywords": [
+    "testing",
+    "graphql",
+    "graphile",
+    "postgraphile",
+    "v5",
+    "postgresql",
+    "test"
+  ],
+  "author": "City of San Francisco",
+  "license": "MIT",
+  "dependencies": {
+    "grafast": "^1.0.0-rc.4",
+    "graphile-build": "^5.0.0-rc.3",
+    "graphile-build-pg": "^5.0.0-rc.3",
+    "graphile-config": "1.0.0-rc.3",
+    "pg": "^8.17.1",
+    "postgraphile": "^5.0.0-rc.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "@types/pg": "^8.16.0",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "graphql": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

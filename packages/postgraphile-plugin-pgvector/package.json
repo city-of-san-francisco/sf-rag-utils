@@ -15,7 +15,8 @@
   "scripts": {
     "build": "tsc",
     "typecheck": "tsc --noEmit",
-    "test": "echo 'No tests'"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "keywords": [
     "postgraphile",
@@ -35,8 +36,11 @@
     "pg-sql2": "^5.0.0-rc.3"
   },
   "devDependencies": {
+    "@sf-rag/graphile-test": "workspace:*",
+    "@constructive-io/settings": "workspace:*",
     "@types/node": "^25.0.3",
-    "typescript": "^5.9.3"
+    "typescript": "^5.9.3",
+    "vitest": "^4.0.18"
   },
   "peerDependencies": {
     "graphql": "^16.9.0",
