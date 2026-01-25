@@ -1,3 +1,17 @@
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+<p align="center" width="100%">
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
+   <a href="https://www.npmjs.com/package/@sf-ai/sdk"><img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Fsf-sdk%2Fpackage.json"/></a>
+</p>
+
+<p align="center" width="100%">
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+</p>
+
 # @sf-ai/sdk
 
 Type-safe SDK for the San Francisco database with GraphQL codegen.
@@ -122,4 +136,4 @@ The SDK is generated from the `rag` schema which includes:
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)

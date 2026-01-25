@@ -5,6 +5,7 @@
 <p align="center" width="100%">
    <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
    <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
+   <a href="https://www.npmjs.com/package/@sf-ai/rag-loader"><img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-loader%2Fpackage.json"/></a>
 </p>
 
 <p align="center" width="100%">
@@ -157,4 +158,4 @@ interface ChunkFileData {
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)
