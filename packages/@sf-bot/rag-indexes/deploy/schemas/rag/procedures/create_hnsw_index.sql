@@ -17,13 +17,14 @@ AS $$
 DECLARE
   v_model_id uuid;
   v_model_name text;
+  v_model_dimensions int;
   v_index_name text;
   v_op_class text;
   v_sql text;
 BEGIN
   -- Get model
   IF p_model_name IS NOT NULL THEN
-    SELECT id, name INTO v_model_id, v_model_name
+    SELECT id, name, dimensions INTO v_model_id, v_model_name, v_model_dimensions
     FROM rag.embedding_model
     WHERE name = p_model_name;
 
@@ -32,7 +33,7 @@ BEGIN
     END IF;
   ELSE
     -- Use default model for collection
-    SELECT em.id, em.name INTO v_model_id, v_model_name
+    SELECT em.id, em.name, em.dimensions INTO v_model_id, v_model_name, v_model_dimensions
     FROM rag.collection_model cm
     JOIN rag.embedding_model em ON em.id = cm.model_id
     WHERE cm.collection_id = p_collection_id
@@ -40,7 +41,7 @@ BEGIN
     LIMIT 1;
 
     IF NOT FOUND THEN
-      SELECT em.id, em.name INTO v_model_id, v_model_name
+      SELECT em.id, em.name, em.dimensions INTO v_model_id, v_model_name, v_model_dimensions
       FROM rag.collection_model cm
       JOIN rag.embedding_model em ON em.id = cm.model_id
       WHERE cm.collection_id = p_collection_id
@@ -66,9 +67,11 @@ BEGIN
     replace(v_model_name, '-', '_');
 
   -- Build and execute CREATE INDEX
+  -- Cast vector to specific dimensions to support dimensionless vector columns
   v_sql := format(
-    'CREATE INDEX IF NOT EXISTS %I ON rag.embedding USING hnsw (vector %s) WITH (m = %s, ef_construction = %s) WHERE model_id = %L',
+    'CREATE INDEX IF NOT EXISTS %I ON rag.embedding USING hnsw ((vector::vector(%s)) %s) WITH (m = %s, ef_construction = %s) WHERE model_id = %L',
     v_index_name,
+    v_model_dimensions,
     v_op_class,
     p_m,
     p_ef_construction,

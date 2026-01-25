@@ -237,9 +237,9 @@ describe('rag functions', () => {
         `, [chunkResult.rows[0].id, modelId, `[${0.1 * i}, ${0.2 * i}, ${0.3 * i}]`]);
       }
 
-      // Search
+      // Search - explicitly cast to uuid to avoid text overload
       const result = await pg.query(`
-        SELECT * FROM rag.search_similar($1, '[0.1, 0.2, 0.3]'::vector, NULL, 2)
+        SELECT * FROM rag.search_similar($1::uuid, '[0.1, 0.2, 0.3]'::vector, NULL, 2)
       `, [collectionId]);
 
       expect(result.rows.length).toBe(2);
