@@ -77,6 +77,14 @@ export function createRAGKit(config: RAGKitConfig = {}): AgentKit {
   // RAG is enabled if explicitly set to true, or if database URL is provided and not explicitly disabled
   const ragEnabled = config.ragEnabled ?? (ragEnabledEnv === 'true' || (ragEnabledEnv !== 'false' && !!databaseUrl));
 
+  console.log('[agentic-kit] RAG config:', {
+    ragEnabled,
+    ragEnabledEnv,
+    hasDatabaseUrl: !!databaseUrl,
+    configRagEnabled: config.ragEnabled,
+    configDatabaseUrl: config.databaseUrl ? '[set]' : undefined,
+  });
+
   const kit = new AgentKit();
 
   if (ragEnabled && databaseUrl) {

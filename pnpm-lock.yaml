@@ -98,6 +98,9 @@ importers:
       next:
         specifier: ^15.3.3
         version: 15.5.9(@babel/core@7.28.6)(react-dom@19.2.3(react@19.2.3))(react@19.2.3)
+      pg:
+        specifier: ^8.17.2
+        version: 8.17.2
       react:
         specifier: ^19.1.0
         version: 19.2.3
@@ -111,6 +114,9 @@ importers:
       '@types/node':
         specifier: ^22.15.29
         version: 22.19.7
+      '@types/pg':
+        specifier: ^8.16.0
+        version: 8.16.0
       '@types/react':
         specifier: ^19.1.6
         version: 19.2.9
