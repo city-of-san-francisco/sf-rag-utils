@@ -27,10 +27,11 @@
       "types": "./dist/codegen/index.d.ts"
     }
   },
-  "scripts": {
-    "build": "tsc",
-    "typecheck": "tsc --noEmit"
-  },
+    "scripts": {
+      "build": "tsc",
+      "typecheck": "tsc --noEmit",
+      "test": "echo 'No tests'"
+    },
   "keywords": [
     "postgraphile",
     "graphql",

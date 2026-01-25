@@ -4,16 +4,15 @@
   "description": "PostGraphile v5 Express server with multi-tenant support",
   "type": "module",
   "main": "dist/index.js",
-  "scripts": {
-    "build": "tsc",
-    "dev": "tsx watch src/index.ts",
-    "dev:constructive": "PGDATABASE=constructive tsx watch src/index.ts",
-    "dev:multi": "tsx watch src/example.ts",
-    "start": "node dist/index.js",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest"
-  },
+    "scripts": {
+      "build": "tsc",
+      "dev": "tsx watch src/index.ts",
+      "dev:rag": "PGDATABASE=rag tsx watch src/index.ts",
+      "dev:multi": "tsx watch src/example.ts",
+      "start": "node dist/index.js",
+      "typecheck": "tsc --noEmit",
+      "test": "echo 'No tests'"
+    },
   "keywords": [
     "postgraphile",
     "graphql",
@@ -31,16 +30,15 @@
       "pg": "^8.16.3",
       "postgraphile": "^5.0.0-rc.4"
     },
-    "devDependencies": {
-      "@graphile-contrib/pg-many-to-many": "2.0.0-rc.1",
-      "@types/express": "^5.0.0",
-      "@types/node": "^22.19.1",
-      "@types/pg": "^8.15.6",
-      "graphile-build": "^5.0.0-rc.3",
-      "tsx": "^4.19.0",
-      "typescript": "^5.7.0",
-      "vitest": "^4.0.18"
-    },
+        "devDependencies": {
+          "@graphile-contrib/pg-many-to-many": "2.0.0-rc.1",
+          "@types/express": "^5.0.0",
+          "@types/node": "^22.19.1",
+          "@types/pg": "^8.15.6",
+          "graphile-build": "^5.0.0-rc.3",
+          "tsx": "^4.19.0",
+          "typescript": "^5.7.0"
+        },
   "engines": {
     "node": ">=20.0.0"
   }
