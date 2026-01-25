@@ -5,18 +5,19 @@ import { makePgService } from 'postgraphile/adaptors/pg';
 import { grafserv } from 'postgraphile/grafserv/express/v4';
 import type { GraphileConfig } from 'graphile-config';
 import { ConstructivePreset } from '@sf-ai/graphile-settings';
+import { getPgEnvOptions, toPgEnvVars } from 'pg-env';
+import { teardownPgPools } from 'pg-cache';
 import { DEFAULT_SCHEMAS as DEFAULT_SCHEMA_LIST } from './schemas.js';
 
 const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5433;
-const PGHOST = process.env.PGHOST || 'localhost';
-const PGPORT = process.env.PGPORT || '5432';
-const PGUSER = process.env.PGUSER || process.env.USER || 'postgres';
-const PGPASSWORD = process.env.PGPASSWORD || '';
-const PGDATABASE = process.env.PGDATABASE || 'postgres';
+
+// Use pg-env to get PostgreSQL configuration from environment variables
+const pgConfig = getPgEnvOptions();
+const { host, port, user, password, database } = pgConfig;
 
 const DATABASE_URL =
   process.env.DATABASE_URL ||
-  `postgres://${PGUSER}${PGPASSWORD ? ':' + PGPASSWORD : ''}@${PGHOST}:${PGPORT}/${PGDATABASE}`;
+  `postgres://${user}${password ? ':' + password : ''}@${host}:${port}/${database}`;
 
 const SCHEMAS = process.env.SCHEMAS
   ? process.env.SCHEMAS.split(',')
@@ -73,9 +74,23 @@ async function main() {
     console.log(`PostGraphile v5 server listening at http://localhost:${PORT}`);
     console.log(`GraphQL endpoint: http://localhost:${PORT}/graphql`);
     console.log(`GraphiQL: http://localhost:${PORT}/graphiql`);
-    console.log(`Database: ${PGDATABASE}`);
+    console.log(`Database: ${database}`);
     console.log(`Schemas: ${SCHEMAS.join(', ')}`);
   });
+
+  // Graceful shutdown
+  const shutdown = async () => {
+    console.log('Shutting down...');
+    await pgl.release();
+    await teardownPgPools(true);
+    server.close(() => {
+      console.log('Server closed');
+      process.exit(0);
+    });
+  };
+
+  process.on('SIGTERM', shutdown);
+  process.on('SIGINT', shutdown);
 }
 
 main().catch((e) => {
