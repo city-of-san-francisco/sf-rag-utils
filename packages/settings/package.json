@@ -1,0 +1,59 @@
+{
+  "name": "@sf-ai/graphile-settings",
+  "version": "0.0.1",
+  "description": "Shared PostGraphile v5 settings, presets, and plugins for Constructive",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "require": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    },
+    "./plugins": {
+      "import": "./dist/plugins/index.js",
+      "require": "./dist/plugins/index.js",
+      "types": "./dist/plugins/index.d.ts"
+    },
+    "./presets": {
+      "import": "./dist/presets/index.js",
+      "require": "./dist/presets/index.js",
+      "types": "./dist/presets/index.d.ts"
+    },
+    "./codegen": {
+      "import": "./dist/codegen/index.js",
+      "require": "./dist/codegen/index.js",
+      "types": "./dist/codegen/index.d.ts"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit"
+  },
+  "keywords": [
+    "postgraphile",
+    "graphql",
+    "postgresql",
+    "settings",
+    "presets"
+  ],
+  "author": "Constructive <developers@constructive.io>",
+  "license": "MIT",
+  "dependencies": {
+    "@graphile-contrib/pg-many-to-many": "2.0.0-rc.1",
+    "graphile-build": "^5.0.0-rc.3",
+    "graphile-build-pg": "^5.0.0-rc.3",
+    "graphile-config": "1.0.0-rc.3",
+    "graphql": "^16.9.0",
+    "inflekt": "^0.3.0",
+    "postgraphile-plugin-connection-filter": "^3.0.0-rc.1"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "typescript": "^5.7.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
