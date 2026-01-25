@@ -24,7 +24,7 @@ jobs:
           - '@sf-ai/rag-core'
           - '@sf-ai/rag-functions'
           - '@sf-ai/rag-indexes'
-          - '@sf-ai/sf-docs-embeddings'
+          - '@san-francisco/sf-docs-embeddings'
 
     env:
       PGHOST: localhost

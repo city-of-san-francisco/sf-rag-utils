@@ -11,7 +11,7 @@
   <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
 </p>
 
-# @sf-ai/sf-docs-embeddings
+# @san-francisco/sf-docs-embeddings
 
 San Francisco documentation embeddings - example RAG data package.
 
@@ -33,7 +33,7 @@ This package demonstrates how to ship pre-computed embeddings as PGPM migrations
 pgpm deploy @sf-ai/rag-core
 
 # Then install this data package
-pgpm deploy @sf-ai/sf-docs-embeddings
+pgpm deploy @san-francisco/sf-docs-embeddings
 ```
 
 ## Data Structure

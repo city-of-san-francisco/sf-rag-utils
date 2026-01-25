@@ -1,5 +1,5 @@
 {
-  "name": "@sf-ai/sf-docs-embeddings",
+  "name": "@san-francisco/sf-docs-embeddings",
   "version": "0.2.0",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "San Francisco documentation embeddings - example RAG data package",

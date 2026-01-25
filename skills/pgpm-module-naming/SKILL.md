@@ -32,7 +32,7 @@ Defined in `package.json` as the `name` field. Used for npm distribution and the
 
 **Examples:**
 - `@sf-ai/rag-core`
-- `@sf-ai/sf-docs-embeddings`
+- `@san-francisco/sf-docs-embeddings`
 - `@pgpm/base32`
 
 ### 2. Control File Name / Extension Name (for PostgreSQL)
@@ -95,7 +95,7 @@ Consider the `sf-docs-embeddings` module:
 **package.json** (npm name for distribution):
 ```json
 {
-  "name": "@sf-ai/sf-docs-embeddings",
+  "name": "@san-francisco/sf-docs-embeddings",
   "version": "0.0.3"
 }
 ```
