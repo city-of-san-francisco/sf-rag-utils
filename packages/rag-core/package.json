@@ -1,6 +1,6 @@
 {
   "name": "@sf-ai/rag-core",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "Core RAG schema with pgvector support for document embeddings",
   "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
