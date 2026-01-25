@@ -1,7 +1,7 @@
 -- Deploy schemas/rag/procedures/create_hnsw_index to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-rag-utils/rag-core
+-- requires: @sf-bot/rag-core
 
 BEGIN;
 

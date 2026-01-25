@@ -1,5 +1,5 @@
 {
-  "name": "@san-francisco/sf-docs-embeddings",
+  "name": "@sf-bot/sf-docs-embeddings",
   "version": "0.0.6",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "San Francisco documentation embeddings - example RAG data package",
@@ -39,5 +39,6 @@
   "devDependencies": {
     "makage": "0.1.9",
     "pgsql-test": "^2.18.15"
-  }
+  },
+  "gitHead": "87eb2c4e4c0b4ff6721e7516330a106c81da5121"
 }

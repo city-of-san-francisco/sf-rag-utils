@@ -9,12 +9,12 @@
   <a href="https://github.com/city-of-san-francisco/license">
     <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
   </a>
-  <a href="https://www.npmjs.com/package/@sf-rag-utils/rag-indexes">
+  <a href="https://www.npmjs.com/package/@sf-bot/rag-indexes">
     <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-indexes%2Fpackage.json"/>
   </a>
 </p>
 
-# @sf-rag-utils/rag-indexes
+# @sf-bot/rag-indexes
 
 RAG vector index helpers for HNSW and IVFFlat.
 
@@ -92,7 +92,7 @@ SELECT rag.drop_vector_index('idx_rag_embedding_hnsw_...');
 
 ## Dependencies
 
-- `@sf-rag-utils/rag-core`
+- `@sf-bot/rag-core`
 
 ## License
 

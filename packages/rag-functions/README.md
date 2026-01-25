@@ -9,12 +9,12 @@
   <a href="https://github.com/city-of-san-francisco/license">
     <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
   </a>
-  <a href="https://www.npmjs.com/package/@sf-rag-utils/rag-functions">
+  <a href="https://www.npmjs.com/package/@sf-bot/rag-functions">
     <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-functions%2Fpackage.json"/>
   </a>
 </p>
 
-# @sf-rag-utils/rag-functions
+# @sf-bot/rag-functions
 
 RAG functions for import, export, and vector search.
 
@@ -77,7 +77,7 @@ SELECT * FROM rag.export_embeddings_csv('collection-uuid', 'text-embedding-3-sma
 
 ## Dependencies
 
-- `@sf-rag-utils/rag-core`
+- `@sf-bot/rag-core`
 
 ## License
 
