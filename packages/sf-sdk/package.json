@@ -1,0 +1,47 @@
+{
+  "name": "@sf-ai/sdk",
+  "version": "0.1.0",
+  "description": "Type-safe SDK for the San Francisco database with GraphQL codegen",
+  "author": "City of San Francisco <opensource@sfgov.org>",
+  "license": "MIT",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+  },
+  "scripts": {
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "lint": "eslint . --fix",
+    "test": "jest --passWithNoTests",
+    "test:watch": "jest --watch",
+    "codegen": "npx @constructive-io/graphql-codegen generate -c graphql-codegen.config.ts",
+    "codegen:orm": "npx @constructive-io/graphql-codegen generate-orm -c graphql-codegen.config.ts",
+    "codegen:all": "npm run codegen && npm run codegen:orm"
+  },
+  "keywords": [
+    "san-francisco",
+    "sdk",
+    "graphql",
+    "codegen",
+    "orm",
+    "postgresql"
+  ],
+  "dependencies": {},
+  "devDependencies": {
+    "@constructive-io/graphql-codegen": "^3.0.3",
+    "makage": "0.1.9"
+  }
+}
