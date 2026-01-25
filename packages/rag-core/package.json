@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/rag-core",
-  "version": "0.0.2",
+  "version": "0.0.3",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "Core RAG schema with pgvector support for document embeddings",
   "homepage": "https://github.com/constructive-io/sf-bot",
