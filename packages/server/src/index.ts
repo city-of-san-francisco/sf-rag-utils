@@ -5,9 +5,13 @@ import { makePgService } from 'postgraphile/adaptors/pg';
 import { grafserv } from 'postgraphile/grafserv/express/v4';
 import type { GraphileConfig } from 'graphile-config';
 import { ConstructivePreset } from '@constructive-io/settings';
-import { getPgEnvOptions, toPgEnvVars } from 'pg-env';
+import { getPgEnvOptions } from 'pg-env';
 import { teardownPgPools } from 'pg-cache';
 import { DEFAULT_SCHEMAS as DEFAULT_SCHEMA_LIST } from './schemas.js';
+import {
+  validateDatabase,
+  printValidationError,
+} from './validate-database.js';
 
 const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5433;
 
@@ -61,6 +65,18 @@ const pgl = postgraphile(preset);
 const serv = pgl.createServ(grafserv);
 
 async function main() {
+  // Validate database has required RAG schema and tables
+  console.log('Validating database...');
+  const validation = await validateDatabase(DATABASE_URL);
+
+  if (!validation.valid) {
+    printValidationError(validation);
+    process.exit(1);
+  }
+
+  console.log('Database validation passed.');
+  console.log('');
+
   const app = express();
   const server = createServer(app);
 
