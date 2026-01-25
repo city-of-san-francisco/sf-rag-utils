@@ -1,6 +1,6 @@
 {
   "name": "@sf-rag-utils/rag-functions",
-  "version": "0.0.5",
+  "version": "0.0.6",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "RAG functions for import, export, and vector search",
   "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
