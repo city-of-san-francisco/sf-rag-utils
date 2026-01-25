@@ -5,11 +5,13 @@ export default defineConfig({
     default: {
       db: {
         pgpm: {
-          modulePath: '../rag-core',
+          modulePath: '@sf-ai/rag-core',
         },
         schemas: ['rag'],
       },
       output: './src/generated',
+      reactQuery: true,
+      orm: true,
       tables: {
         include: ['*'],
         exclude: ['_*'],
@@ -25,10 +27,6 @@ export default defineConfig({
       codegen: {
         maxFieldDepth: 2,
         skipQueryField: true,
-      },
-      orm: {
-        output: './src/generated/orm',
-        useSharedTypes: true,
       },
     },
   },
