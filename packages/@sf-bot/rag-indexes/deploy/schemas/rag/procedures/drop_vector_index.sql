@@ -36,9 +36,9 @@ BEGIN
   SELECT 
     i.indexname::text AS index_name,
     am.amname::text AS index_type,
-    pg_size_pretty(pg_relation_size(i.indexrelid)) AS index_size
+    pg_size_pretty(pg_relation_size(c.oid)) AS index_size
   FROM pg_indexes i
-  JOIN pg_class c ON c.relname = i.indexname
+  JOIN pg_class c ON c.relname = i.indexname AND c.relnamespace = (SELECT oid FROM pg_namespace WHERE nspname = i.schemaname)
   JOIN pg_am am ON am.oid = c.relam
   WHERE i.schemaname = 'rag'
     AND i.tablename = 'embedding'
