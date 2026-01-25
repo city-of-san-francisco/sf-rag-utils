@@ -21,10 +21,10 @@ jobs:
       matrix:
         package:
           - sf-rag-utils
-          - '@sf-rag-utils/rag-core'
-          - '@sf-rag-utils/rag-functions'
-          - '@sf-rag-utils/rag-indexes'
-          - '@san-francisco/sf-docs-embeddings'
+          - '@sf-bot/rag-core'
+          - '@sf-bot/rag-functions'
+          - '@sf-bot/rag-indexes'
+          - '@sf-bot/sf-docs-embeddings'
 
     env:
       PGHOST: localhost

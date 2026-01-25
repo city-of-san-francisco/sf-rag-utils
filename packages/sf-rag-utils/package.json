@@ -34,5 +34,6 @@
   "devDependencies": {
     "makage": "0.1.9",
     "pgsql-test": "^2.18.15"
-  }
+  },
+  "gitHead": "87eb2c4e4c0b4ff6721e7516330a106c81da5121"
 }

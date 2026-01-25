@@ -9,12 +9,12 @@
   <a href="https://github.com/city-of-san-francisco/license">
     <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
   </a>
-  <a href="https://www.npmjs.com/package/@san-francisco/sf-docs-embeddings">
+  <a href="https://www.npmjs.com/package/@sf-bot/sf-docs-embeddings">
     <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Fsf-docs-embeddings%2Fpackage.json"/>
   </a>
 </p>
 
-# @san-francisco/sf-docs-embeddings
+# @sf-bot/sf-docs-embeddings
 
 San Francisco documentation embeddings - example RAG data package.
 
@@ -33,10 +33,10 @@ This package demonstrates how to ship pre-computed embeddings as PGPM migrations
 
 ```bash
 # Install the RAG schema first
-pgpm deploy @sf-rag-utils/rag-core
+pgpm deploy @sf-bot/rag-core
 
 # Then install this data package
-pgpm deploy @san-francisco/sf-docs-embeddings
+pgpm deploy @sf-bot/sf-docs-embeddings
 ```
 
 ## Data Structure
@@ -68,7 +68,7 @@ SELECT * FROM rag.export_embeddings_csv('your-collection-id');
 
 ## Dependencies
 
-- `@sf-rag-utils/rag-core`
+- `@sf-bot/rag-core`
 
 ## License
 

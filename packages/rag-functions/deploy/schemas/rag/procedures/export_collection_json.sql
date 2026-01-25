@@ -1,7 +1,7 @@
 -- Deploy schemas/rag/procedures/export_collection_json to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-rag-utils/rag-core
+-- requires: @sf-bot/rag-core
 
 BEGIN;
 
