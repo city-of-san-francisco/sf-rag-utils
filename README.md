@@ -4,10 +4,10 @@
 
 <p align="center" width="100%">
    <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
-   <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" /></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
-# sf-bot
+# sf-rag-utils
 
 A pgpm workspace for building database-driven applications for the City of San Francisco.
 
@@ -31,7 +31,7 @@ pgpm docker start
 eval "$(pgpm env)"
 
 # Deploy a module to a database
-cd packages/sf-bot
+cd packages/sf-rag-utils
 pgpm deploy --createdb --database sf_bot_dev
 
 # Run tests
@@ -126,7 +126,7 @@ const result = await db.query('SELECT * FROM user_data');
 ## Project Structure
 
 ```
-sf-bot/
+sf-rag-utils/
 ├── README.md
 ├── package.json
 ├── pgpm.json
@@ -135,7 +135,7 @@ sf-bot/
 │   ├── rag-core/             # Core RAG schema with pgvector
 │   ├── rag-functions/        # RAG import/export/search functions
 │   ├── rag-indexes/          # Vector index helpers (HNSW, IVFFlat)
-│   ├── sf-bot/               # Main application module
+│   ├── sf-rag-utils/               # Main application module
 │   └── sf-docs-embeddings/   # Example SF docs data package
 └── skills/                   # AI agent skills documentation
     ├── pgpm-*/               # pgpm CLI and workflow skills
