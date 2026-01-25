@@ -1,5 +1,5 @@
 {
-  "name": "@sf-ai/graphile-server",
+  "name": "@constructive-io/server",
   "version": "0.0.1",
   "description": "PostGraphile v5 Express server",
   "type": "module",
@@ -20,8 +20,8 @@
   ],
   "author": "Constructive <developers@constructive.io>",
   "license": "MIT",
-  "dependencies": {
-    "@sf-ai/graphile-settings": "workspace:*",
+    "dependencies": {
+      "@constructive-io/settings": "workspace:*",
     "express": "^4.21.2",
     "graphile-config": "1.0.0-rc.3",
     "graphql": "^16.9.0",

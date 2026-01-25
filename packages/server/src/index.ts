@@ -4,7 +4,7 @@ import { postgraphile } from 'postgraphile';
 import { makePgService } from 'postgraphile/adaptors/pg';
 import { grafserv } from 'postgraphile/grafserv/express/v4';
 import type { GraphileConfig } from 'graphile-config';
-import { ConstructivePreset } from '@sf-ai/graphile-settings';
+import { ConstructivePreset } from '@constructive-io/settings';
 import { getPgEnvOptions, toPgEnvVars } from 'pg-env';
 import { teardownPgPools } from 'pg-cache';
 import { DEFAULT_SCHEMAS as DEFAULT_SCHEMA_LIST } from './schemas.js';
@@ -24,7 +24,7 @@ const SCHEMAS = process.env.SCHEMAS
   : [...DEFAULT_SCHEMA_LIST];
 
 /**
- * PostGraphile v5 preset using ConstructivePreset from @sf-ai/graphile-settings.
+ * PostGraphile v5 preset using ConstructivePreset from @constructive-io/settings.
  *
  * The ConstructivePreset includes:
  * - MinimalPreset (no Node/Relay features, keeps `id` as `id`)
@@ -36,7 +36,7 @@ const SCHEMAS = process.env.SCHEMAS
  * - EnableAllFilterColumnsPreset (filter on all columns, not just indexed)
  * - ManyToManyOptInPreset (opt-in many-to-many via @behavior +manyToMany)
  *
- * See @sf-ai/graphile-settings for full documentation.
+ * See @constructive-io/settings for full documentation.
  */
 const preset: GraphileConfig.Preset = {
   extends: [ConstructivePreset],

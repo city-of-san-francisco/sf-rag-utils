@@ -167,9 +167,9 @@ importers:
 
   packages/server:
     dependencies:
-      '@sf-ai/graphile-settings':
+      '@constructive-io/settings':
         specifier: workspace:*
-        version: link:../settings
+        version: link:../server-settings
       express:
         specifier: ^4.21.2
         version: 4.22.1
@@ -217,7 +217,7 @@ importers:
         specifier: ^5.7.0
         version: 5.9.3
 
-  packages/settings:
+  packages/server-settings:
     dependencies:
       '@graphile-contrib/pg-many-to-many':
         specifier: 2.0.0-rc.1
