@@ -3,7 +3,7 @@
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/city-of-san-francisco/blob/main/LICENSE"><img height="20" src="https://img.shields.io/badge/license-MIT-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
    <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
@@ -173,4 +173,4 @@ No developer or entity involved in creating this software will be liable for any
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)

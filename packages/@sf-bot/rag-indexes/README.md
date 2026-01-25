@@ -80,4 +80,4 @@ SELECT rag.drop_vector_index('idx_rag_embedding_hnsw_...');
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)
