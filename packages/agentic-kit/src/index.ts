@@ -80,6 +80,7 @@ export function createRAGKit(config: RAGKitConfig = {}): AgentKit {
   const kit = new AgentKit();
 
   if (ragEnabled && databaseUrl) {
+    console.log('[agentic-kit] Initializing in RAG mode with database context retrieval');
     kit.addProvider(new RAGProvider({
       databaseUrl,
       ollamaHost,
@@ -90,6 +91,7 @@ export function createRAGKit(config: RAGKitConfig = {}): AgentKit {
       schema: config.schema || getEnv('RAG_SCHEMA') || 'intelligence',
     }));
   } else {
+    console.log('[agentic-kit] Initializing in direct Ollama mode (no RAG)');
     kit.addProvider(new OllamaProvider({
       baseUrl: ollamaHost,
       defaultModel: config.chatModel || getEnv('RAG_CHAT_MODEL') || 'llama3.2',

@@ -96,7 +96,9 @@ export class RAGProvider implements AgentProvider {
   }
 
   async generate(input: GenerateInput): Promise<string> {
+    console.log('[agentic-kit] RAG mode: generating response with context retrieval');
     const context = await this.retrieveContext(input.prompt);
+    console.log(`[agentic-kit] RAG context retrieved: ${context ? `${context.length} chars` : 'none'}`);
 
     const response = await fetch(`${this.ollamaHost}/api/chat`, {
       method: 'POST',
@@ -118,9 +120,11 @@ export class RAGProvider implements AgentProvider {
   }
 
   async generateStream(input: GenerateInput, callbacks: StreamCallbacks): Promise<void> {
+    console.log('[agentic-kit] RAG mode: streaming response with context retrieval');
     callbacks.onStateChange?.('thinking');
 
     const context = await this.retrieveContext(input.prompt);
+    console.log(`[agentic-kit] RAG context retrieved: ${context ? `${context.length} chars` : 'none'}`);
 
     const response = await fetch(`${this.ollamaHost}/api/chat`, {
       method: 'POST',

@@ -61,6 +61,7 @@ export class OllamaProvider implements AgentProvider {
   }
 
   async generate(input: GenerateInput): Promise<string> {
+    console.log('[agentic-kit] Direct Ollama mode: generating response (no RAG context)');
     const model = input.model || this.defaultModel;
 
     if (input.messages && input.messages.length > 0) {
@@ -113,6 +114,7 @@ export class OllamaProvider implements AgentProvider {
   }
 
   async generateStream(input: GenerateInput, callbacks: StreamCallbacks): Promise<void> {
+    console.log('[agentic-kit] Direct Ollama mode: streaming response (no RAG context)');
     const model = input.model || this.defaultModel;
 
     callbacks.onStateChange?.('thinking');
