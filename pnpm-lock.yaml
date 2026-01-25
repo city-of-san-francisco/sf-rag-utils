@@ -57,6 +57,56 @@ importers:
         specifier: ^5.9.3
         version: 5.9.3
 
+  packages/@san-francisco/sf-docs-embeddings:
+    devDependencies:
+      makage:
+        specifier: 0.1.9
+        version: 0.1.9
+      pgsql-test:
+        specifier: ^2.18.15
+        version: 2.26.1
+    publishDirectory: dist
+
+  packages/@sf-bot/rag-core:
+    devDependencies:
+      makage:
+        specifier: 0.1.9
+        version: 0.1.9
+      pgsql-test:
+        specifier: ^2.18.15
+        version: 2.26.1
+    publishDirectory: dist
+
+  packages/@sf-bot/rag-functions:
+    devDependencies:
+      makage:
+        specifier: 0.1.9
+        version: 0.1.9
+      pgsql-test:
+        specifier: ^2.18.15
+        version: 2.26.1
+    publishDirectory: dist
+
+  packages/@sf-bot/rag-indexes:
+    devDependencies:
+      makage:
+        specifier: 0.1.9
+        version: 0.1.9
+      pgsql-test:
+        specifier: ^2.18.15
+        version: 2.26.1
+    publishDirectory: dist
+
+  packages/sf-bot:
+    devDependencies:
+      makage:
+        specifier: 0.1.9
+        version: 0.1.9
+      pgsql-test:
+        specifier: ^2.18.15
+        version: 2.26.1
+    publishDirectory: dist
+
 packages:
 
   '@babel/code-frame@7.28.6':
