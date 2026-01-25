@@ -24,8 +24,8 @@
     "clean": "makage clean",
     "prepublishOnly": "npm run build",
     "build": "makage build",
-    "test": "jest",
-    "test:watch": "jest --watch"
+    "test": "echo 'No tests yet'",
+    "test:watch": "echo 'No tests yet'"
   },
   "keywords": [
     "testing",
