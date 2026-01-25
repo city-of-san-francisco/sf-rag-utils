@@ -3,7 +3,15 @@
 </p>
 
 <p align="center" width="100%">
-   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+  <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml">
+    <img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" />
+  </a>
+  <a href="https://github.com/city-of-san-francisco/license">
+    <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
+  </a>
+  <a href="https://www.npmjs.com/package/@san-francisco/sf-docs-embeddings">
+    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-bot?filename=packages%2Fsf-docs-embeddings%2Fpackage.json"/>
+  </a>
 </p>
 
 # @san-francisco/sf-docs-embeddings
