@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/sf-docs-embeddings",
-  "version": "0.0.6",
+  "version": "0.1.0",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "San Francisco documentation embeddings - example RAG data package",
   "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",

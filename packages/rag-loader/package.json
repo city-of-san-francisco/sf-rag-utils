@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/rag-loader",
-  "version": "0.0.1",
+  "version": "0.1.0",
   "description": "Lazy-loading RAG utilities for fetching and caching chunks from GitHub data repos",
   "author": "City of San Francisco <opensource@sfgov.org>",
   "license": "MIT",
