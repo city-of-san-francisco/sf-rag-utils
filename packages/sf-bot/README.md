@@ -1,19 +1,17 @@
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+<p align="center" width="100%">
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" /></a>
+</p>
+
 # sf-bot
-
-<p align="center" width="100%">
-  <img height="250" src="https://raw.githubusercontent.com/constructive-io/constructive/refs/heads/main/assets/outline-logo.svg" />
-</p>
-
-<p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" />
-  </a>
-   <a href="https://www.npmjs.com/package/sf-bot"><img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-bot?filename=packages%2Fsf-bot%2Fpackage.json"/></a>
-</p>
 
 ## Developing
 
-This module was generated with `pgpm init`. For a complete guide on creating and testing database modules, see [Creating Your First Module](https://constructive.io/learn/modular-postgres/creating-first-module).
+This module was generated with `pgpm init`.
 
 ```sh
 # Install dependencies
@@ -28,10 +26,6 @@ pnpm test:watch
 # Deploy to a database
 pgpm deploy --database your_db --createdb --yes
 ```
-
-## Credits
-
-**🛠 Built by the [Constructive](https://constructive.io) team — creators of modular Postgres tooling for secure, composable backends. If you like our work, contribute on [GitHub](https://github.com/constructive-io).**
 
 ## Disclaimer
 

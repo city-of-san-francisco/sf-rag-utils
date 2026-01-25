@@ -163,10 +163,6 @@ The `skills/` directory contains documentation for AI agents working with this c
 - `pgsql-test-scenario-setup` — Complex test scenarios
 - `pgsql-test-snapshot` — Snapshot testing utilities
 
-## Credits
-
-Built by the [Constructive](https://constructive.io) team — creators of modular Postgres tooling for secure, composable backends.
-
 ## Disclaimer
 
 AS DESCRIBED IN THE LICENSES, THE SOFTWARE IS PROVIDED "AS IS", AT YOUR OWN RISK, AND WITHOUT WARRANTIES OF ANY KIND.

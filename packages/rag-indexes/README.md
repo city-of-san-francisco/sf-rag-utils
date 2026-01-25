@@ -1,3 +1,11 @@
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+<p align="center" width="100%">
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+</p>
+
 # @sf-bot/rag-indexes
 
 RAG vector index helpers for HNSW and IVFFlat.

@@ -3,17 +3,17 @@
   "version": "0.0.3",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "Core RAG schema with pgvector support for document embeddings",
-  "homepage": "https://github.com/constructive-io/sf-bot",
+  "homepage": "https://github.com/city-of-san-francisco/sf-bot",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/constructive-io/sf-bot"
+    "url": "https://github.com/city-of-san-francisco/sf-bot"
   },
   "bugs": {
-    "url": "https://github.com/constructive-io/sf-bot/issues"
+    "url": "https://github.com/city-of-san-francisco/sf-bot/issues"
   },
   "files": [
     "deploy",
