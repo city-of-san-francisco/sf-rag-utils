@@ -34,7 +34,7 @@ describe('rag schema', () => {
       WHERE table_schema = 'rag' AND table_name = 'embedding_model'
       ORDER BY ordinal_position
     `);
-    expect(result.rows.map(r => r.column_name)).toEqual([
+    expect(result.rows.map((r: { column_name: string }) => r.column_name)).toEqual([
       'id', 'name', 'provider', 'dimensions', 'metadata', 'created_at', 'updated_at'
     ]);
   });
@@ -45,7 +45,7 @@ describe('rag schema', () => {
       WHERE table_schema = 'rag' AND table_name = 'collection'
       ORDER BY ordinal_position
     `);
-    expect(result.rows.map(r => r.column_name)).toEqual([
+    expect(result.rows.map((r: { column_name: string }) => r.column_name)).toEqual([
       'id', 'name', 'description', 'chunk_config', 'metadata', 'created_at', 'updated_at'
     ]);
   });
@@ -56,7 +56,7 @@ describe('rag schema', () => {
       WHERE table_schema = 'rag' AND table_name = 'document'
       ORDER BY ordinal_position
     `);
-    expect(result.rows.map(r => r.column_name)).toEqual([
+    expect(result.rows.map((r: { column_name: string }) => r.column_name)).toEqual([
       'id', 'collection_id', 'source_uri', 'source_type', 'content', 'content_hash', 
       'metadata', 'status', 'created_at', 'updated_at'
     ]);
@@ -68,7 +68,7 @@ describe('rag schema', () => {
       WHERE table_schema = 'rag' AND table_name = 'chunk'
       ORDER BY ordinal_position
     `);
-    expect(result.rows.map(r => r.column_name)).toEqual([
+    expect(result.rows.map((r: { column_name: string }) => r.column_name)).toEqual([
       'id', 'document_id', 'content', 'chunk_index', 'start_offset', 'end_offset', 
       'token_count', 'metadata', 'created_at'
     ]);
@@ -80,10 +80,10 @@ describe('rag schema', () => {
       WHERE table_schema = 'rag' AND table_name = 'embedding'
       ORDER BY ordinal_position
     `);
-    expect(result.rows.map(r => r.column_name)).toEqual([
+    expect(result.rows.map((r: { column_name: string }) => r.column_name)).toEqual([
       'id', 'chunk_id', 'model_id', 'vector', 'metadata', 'created_at'
     ]);
-    const vectorCol = result.rows.find(r => r.column_name === 'vector');
+    const vectorCol = result.rows.find((r: { column_name: string; data_type: string }) => r.column_name === 'vector');
     expect(vectorCol.data_type).toBe('USER-DEFINED');
   });
 });
