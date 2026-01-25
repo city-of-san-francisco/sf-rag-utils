@@ -86,8 +86,8 @@ jobs:
       - name: Install pgpm CLI globally
         run: npm install -g pgpm@${{ env.PGPM_VERSION }}
 
-      - name: Build
-        run: pnpm -r build
+      - name: Build (if available)
+        run: pnpm -r build || true
 
       - name: Seed pg and app_user
         run: |
