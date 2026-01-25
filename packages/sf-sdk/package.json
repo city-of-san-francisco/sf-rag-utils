@@ -1,6 +1,6 @@
 {
   "name": "@sf-ai/sdk",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Type-safe SDK for the San Francisco database with GraphQL codegen",
   "author": "City of San Francisco <opensource@sfgov.org>",
   "license": "MIT",
@@ -39,7 +39,6 @@
     "orm",
     "postgresql"
   ],
-  "dependencies": {},
   "devDependencies": {
     "@constructive-io/graphql-codegen": "^3.0.3",
     "makage": "0.1.9"
