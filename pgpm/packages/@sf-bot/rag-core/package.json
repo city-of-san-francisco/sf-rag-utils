@@ -1,0 +1,34 @@
+{
+  "name": "@sf-bot/rag-core",
+  "version": "0.0.1",
+  "author": "Dan Lynch <pyramation@gmail.com>",
+  "description": "Core RAG schema with pgvector support for document embeddings",
+  "homepage": "https://github.com/constructive-io/sf-bot",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/constructive-io/sf-bot"
+  },
+  "bugs": {
+    "url": "https://github.com/constructive-io/sf-bot/issues"
+  },
+  "scripts": {
+    "lint": "eslint . --fix",
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "keywords": [
+    "rag",
+    "pgvector",
+    "embeddings",
+    "postgresql"
+  ],
+  "devDependencies": {
+    "pgsql-test": "^2.18.15",
+    "makage": "0.1.9"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@san-francisco/sf-docs-embeddings",
+  "version": "0.0.1",
+  "author": "Dan Lynch <pyramation@gmail.com>",
+  "description": "San Francisco documentation embeddings - example RAG data package",
+  "homepage": "https://github.com/constructive-io/sf-bot",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/constructive-io/sf-bot"
+  },
+  "bugs": {
+    "url": "https://github.com/constructive-io/sf-bot/issues"
+  },
+  "scripts": {
+    "lint": "eslint . --fix",
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "keywords": [
+    "san-francisco",
+    "embeddings",
+    "rag",
+    "data"
+  ],
+  "devDependencies": {
+    "pgsql-test": "^2.18.15",
+    "makage": "0.1.9"
+  }
+}

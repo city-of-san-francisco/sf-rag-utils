@@ -1,0 +1,7 @@
+# rag-core extension
+comment = 'Core RAG schema with pgvector support for document embeddings'
+default_version = '0.0.1'
+module_pathname = '$libdir/rag-core'
+requires = 'uuid-ossp,plpgsql,vector'
+relocatable = false
+superuser = false

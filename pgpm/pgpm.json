@@ -1,0 +1,8 @@
+{
+  "packages": [
+    "packages/*",
+    "packages/@sf-bot/*",
+    "packages/@san-francisco/*",
+    "extensions/*"
+  ]
+}

@@ -1,0 +1,7 @@
+# sf-docs-embeddings extension
+comment = 'San Francisco documentation embeddings - example RAG data package'
+default_version = '0.0.1'
+module_pathname = '$libdir/sf-docs-embeddings'
+requires = 'rag-core'
+relocatable = false
+superuser = false

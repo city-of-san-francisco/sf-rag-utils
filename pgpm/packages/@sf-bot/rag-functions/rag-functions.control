@@ -1,0 +1,7 @@
+# rag-functions extension
+comment = 'RAG functions for import, export, and vector search'
+default_version = '0.0.1'
+module_pathname = '$libdir/rag-functions'
+requires = 'rag-core'
+relocatable = false
+superuser = false

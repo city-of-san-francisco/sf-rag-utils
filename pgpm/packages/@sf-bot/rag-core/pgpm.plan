@@ -1,0 +1,12 @@
+%syntax-version=1.0.0
+%project=rag-core
+%uri=rag-core
+
+extensions/vector 2026-01-25T00:55:00Z constructive <constructive@sf-bot> # add pgvector extension
+schemas/rag/schema 2026-01-25T00:55:01Z constructive <constructive@sf-bot> # add rag schema
+schemas/rag/tables/embedding_model/table 2026-01-25T00:55:02Z constructive <constructive@sf-bot> # add embedding_model table
+schemas/rag/tables/collection/table 2026-01-25T00:55:03Z constructive <constructive@sf-bot> # add collection table
+schemas/rag/tables/collection_model/table 2026-01-25T00:55:04Z constructive <constructive@sf-bot> # add collection_model table
+schemas/rag/tables/document/table 2026-01-25T00:55:05Z constructive <constructive@sf-bot> # add document table
+schemas/rag/tables/chunk/table 2026-01-25T00:55:06Z constructive <constructive@sf-bot> # add chunk table
+schemas/rag/tables/embedding/table 2026-01-25T00:55:07Z constructive <constructive@sf-bot> # add embedding table

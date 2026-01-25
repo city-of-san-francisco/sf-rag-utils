@@ -1,0 +1,7 @@
+# rag-indexes extension
+comment = 'RAG vector index helpers for HNSW and IVFFlat'
+default_version = '0.0.1'
+module_pathname = '$libdir/rag-indexes'
+requires = 'rag-core'
+relocatable = false
+superuser = false

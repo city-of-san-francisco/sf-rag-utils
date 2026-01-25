@@ -1,0 +1,7 @@
+# sf-bot extension
+comment = 'sf-bot extension'
+default_version = '0.0.1'
+module_pathname = '$libdir/sf-bot'
+requires = 'uuid-ossp,plpgsql'
+relocatable = false
+superuser = false

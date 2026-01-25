@@ -1,0 +1,35 @@
+{
+  "name": "@sf-bot/rag-indexes",
+  "version": "0.0.1",
+  "author": "Dan Lynch <pyramation@gmail.com>",
+  "description": "RAG vector index helpers for HNSW and IVFFlat",
+  "homepage": "https://github.com/constructive-io/sf-bot",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/constructive-io/sf-bot"
+  },
+  "bugs": {
+    "url": "https://github.com/constructive-io/sf-bot/issues"
+  },
+  "scripts": {
+    "lint": "eslint . --fix",
+    "test": "jest",
+    "test:watch": "jest --watchAll"
+  },
+  "keywords": [
+    "rag",
+    "pgvector",
+    "hnsw",
+    "ivfflat",
+    "indexes"
+  ],
+  "devDependencies": {
+    "pgsql-test": "^2.18.15",
+    "makage": "0.1.9"
+  }
+}
