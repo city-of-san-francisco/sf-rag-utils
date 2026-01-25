@@ -4,14 +4,15 @@
   "description": "PostGraphile v5 Express server",
   "type": "module",
   "main": "dist/index.js",
-  "scripts": {
-    "build": "tsc",
-    "dev": "tsx watch src/index.ts",
-    "dev:rag": "PGDATABASE=rag tsx watch src/index.ts",
-    "start": "node dist/index.js",
-    "typecheck": "tsc --noEmit",
-    "test": "echo 'No tests'"
-  },
+    "scripts": {
+      "build": "tsc",
+      "bootstrap": "./scripts/bootstrap.sh",
+      "dev": "tsx watch src/index.ts",
+      "dev:rag": "PGDATABASE=rag tsx watch src/index.ts",
+      "start": "node dist/index.js",
+      "typecheck": "tsc --noEmit",
+      "test": "echo 'No tests'"
+    },
   "keywords": [
     "postgraphile",
     "graphql",

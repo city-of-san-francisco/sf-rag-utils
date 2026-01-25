@@ -7,7 +7,6 @@ import { InflectorLoggerPreset } from '../plugins/inflector-logger.js';
 import { NoUniqueLookupPreset } from '../plugins/primary-key-only.js';
 import { EnableAllFilterColumnsPreset } from '../plugins/enable-all-filter-columns.js';
 import { ManyToManyOptInPreset } from '../plugins/many-to-many-preset.js';
-import { MetaSchemaPreset } from '../plugins/meta-schema.js';
 
 /**
  * Constructive PostGraphile v5 Preset
@@ -23,7 +22,6 @@ import { MetaSchemaPreset } from '../plugins/meta-schema.js';
  * - Primary key only lookups (no *ByEmail, *ByUsername, etc.)
  * - Connection filter plugin with all columns filterable
  * - Many-to-many relationships (opt-in via @behavior +manyToMany)
- * - Meta schema plugin (_meta query for introspection of tables, fields, indexes)
  *
  * DISABLED PLUGINS:
  * - PgConnectionArgFilterBackwardRelationsPlugin (relation filters bloat the API)
@@ -55,7 +53,6 @@ export const ConstructivePreset: GraphileConfig.Preset = {
     PostGraphileConnectionFilterPreset,
     EnableAllFilterColumnsPreset,
     ManyToManyOptInPreset,
-    MetaSchemaPreset,
   ],
   /**
    * Disable relation filter plugins from postgraphile-plugin-connection-filter.
