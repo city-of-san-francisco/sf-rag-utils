@@ -1,11 +1,11 @@
-# @sf-rag-utils/rag-loader
+# @sf-bot/rag-loader
 
 Lazy-loading RAG utilities for fetching and caching chunks from GitHub data repos.
 
 ## Installation
 
 ```bash
-pnpm add @sf-rag-utils/rag-loader
+pnpm add @sf-bot/rag-loader
 ```
 
 ## Usage
