@@ -132,9 +132,11 @@ sf-bot/
 ├── pgpm.json
 ├── pnpm-workspace.yaml
 ├── packages/
-│   ├── @san-francisco/       # Shared modules
-│   ├── @sf-bot/              # Bot-specific modules
-│   └── sf-bot/               # Main application module
+│   ├── rag-core/             # Core RAG schema with pgvector
+│   ├── rag-functions/        # RAG import/export/search functions
+│   ├── rag-indexes/          # Vector index helpers (HNSW, IVFFlat)
+│   ├── sf-bot/               # Main application module
+│   └── sf-docs-embeddings/   # Example SF docs data package
 └── skills/                   # AI agent skills documentation
     ├── pgpm-*/               # pgpm CLI and workflow skills
     └── pgsql-test-*/         # Database testing skills

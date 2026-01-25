@@ -12,7 +12,7 @@
   "command": {
     "create": {
       "homepage": "https://github.com/city-of-san-francisco/sf-bot",
-      "license": "MIT",
+      "license": "SF",
       "access": "restricted"
     },
     "publish": {
