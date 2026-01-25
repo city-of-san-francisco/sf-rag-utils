@@ -164,8 +164,8 @@ describe('rag functions', () => {
       const importData = {
         version: '1.0',
         collection: { name: 'duplicate-test' },
-        models: [],
-        documents: []
+        models: [] as { name: string; provider: string; dimensions: number }[],
+        documents: [] as { content: string; content_hash: string; chunks: unknown[] }[]
       };
 
       await expect(pg.query(`
@@ -181,8 +181,8 @@ describe('rag functions', () => {
       const importData = {
         version: '1.0',
         collection: { name: 'overwrite-test', description: 'Replaced' },
-        models: [],
-        documents: []
+        models: [] as { name: string; provider: string; dimensions: number }[],
+        documents: [] as { content: string; content_hash: string; chunks: unknown[] }[]
       };
 
       await pg.query(`
