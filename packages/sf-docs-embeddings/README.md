@@ -3,18 +3,15 @@
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/city-of-san-francisco/license">
-    <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
-  </a>
-  <a href="https://www.npmjs.com/package/@sf-bot/sf-docs-embeddings">
-    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Fsf-docs-embeddings%2Fpackage.json"/>
-  </a>
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
-# @sf-bot/sf-docs-embeddings
+<p align="center" width="100%">
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+</p>
+
+# @sf-ai/sf-docs-embeddings
 
 San Francisco documentation embeddings - example RAG data package.
 
@@ -33,10 +30,10 @@ This package demonstrates how to ship pre-computed embeddings as PGPM migrations
 
 ```bash
 # Install the RAG schema first
-pgpm deploy @sf-bot/rag-core
+pgpm deploy @sf-ai/rag-core
 
 # Then install this data package
-pgpm deploy @sf-bot/sf-docs-embeddings
+pgpm deploy @sf-ai/sf-docs-embeddings
 ```
 
 ## Data Structure
@@ -68,7 +65,7 @@ SELECT * FROM rag.export_embeddings_csv('your-collection-id');
 
 ## Dependencies
 
-- `@sf-bot/rag-core`
+- `@sf-ai/rag-core`
 
 ## License
 

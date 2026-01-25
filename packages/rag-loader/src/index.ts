@@ -1,11 +1,11 @@
 /**
- * @sf-bot/rag-loader
+ * @sf-ai/rag-loader
  *
  * Lazy-loading RAG utilities for fetching and caching chunks from GitHub data repos.
  *
  * @example
  * ```ts
- * import { RAGLoader, loadFromRemote, searchByKeywords } from '@sf-bot/rag-loader';
+ * import { RAGLoader, loadFromRemote, searchByKeywords } from '@sf-ai/rag-loader';
  *
  * // Create a loader for a specific data repo
  * const loader = new RAGLoader({

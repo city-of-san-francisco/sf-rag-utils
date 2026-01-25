@@ -2,4 +2,4 @@
 %project=sf-docs-embeddings
 %uri=sf-docs-embeddings
 
-data/seed_collection 2026-01-25T01:10:00Z constructive <constructive@sf-bot> # seed SF docs collection with example data
+data/seed_collection 2026-01-25T01:10:00Z constructive <constructive@sf-ai> # seed SF docs collection with example data

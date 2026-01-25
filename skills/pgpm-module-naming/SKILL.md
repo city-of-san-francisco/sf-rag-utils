@@ -31,8 +31,8 @@ Defined in `package.json` as the `name` field. Used for npm distribution and the
 **Format:** `@scope/package-name` (scoped) or `package-name` (unscoped)
 
 **Examples:**
-- `@sf-bot/rag-core`
-- `@sf-bot/sf-docs-embeddings`
+- `@sf-ai/rag-core`
+- `@sf-ai/sf-docs-embeddings`
 - `@pgpm/base32`
 
 ### 2. Control File Name / Extension Name (for PostgreSQL)
@@ -52,14 +52,14 @@ Defined by the `.control` filename and `%project=` in `pgpm.plan`. Used in Postg
 
 **1. pgpm install command:**
 ```bash
-pgpm install @sf-bot/rag-core @sf-bot/rag-functions @sf-bot/rag-indexes
+pgpm install @sf-ai/rag-core @sf-ai/rag-functions @sf-ai/rag-indexes
 ```
 
 **2. package.json dependencies:**
 ```json
 {
   "dependencies": {
-    "@sf-bot/rag-core": "^0.0.3"
+    "@sf-ai/rag-core": "^0.0.3"
   }
 }
 ```
@@ -95,7 +95,7 @@ Consider the `sf-docs-embeddings` module:
 **package.json** (npm name for distribution):
 ```json
 {
-  "name": "@sf-bot/sf-docs-embeddings",
+  "name": "@sf-ai/sf-docs-embeddings",
   "version": "0.0.3"
 }
 ```
@@ -134,7 +134,7 @@ For example, if your `.control` has `requires = 'pgpm-base32'`, pgpm knows to in
 ### Wrong: Using npm name in .control file
 ```sh
 # WRONG
-requires = '@sf-bot/rag-core'
+requires = '@sf-ai/rag-core'
 
 # CORRECT
 requires = 'rag-core'
@@ -146,13 +146,13 @@ requires = 'rag-core'
 pgpm install rag-core
 
 # CORRECT
-pgpm install @sf-bot/rag-core
+pgpm install @sf-ai/rag-core
 ```
 
 ### Wrong: Using npm name in SQL requires
 ```sql
 -- WRONG
--- requires: @sf-bot/rag-core
+-- requires: @sf-ai/rag-core
 
 -- CORRECT
 -- requires: rag-core
@@ -162,9 +162,9 @@ pgpm install @sf-bot/rag-core
 
 | Context | Use | Example |
 |---------|-----|---------|
-| `pgpm install` | npm name | `@sf-bot/rag-core` |
-| `package.json` name | npm name | `@sf-bot/rag-core` |
-| `package.json` dependencies | npm name | `@sf-bot/rag-core` |
+| `pgpm install` | npm name | `@sf-ai/rag-core` |
+| `package.json` name | npm name | `@sf-ai/rag-core` |
+| `package.json` dependencies | npm name | `@sf-ai/rag-core` |
 | `.control` requires | control name | `rag-core` |
 | SQL `-- requires:` | control name | `rag-core` |
 | `pgpm.plan` %project | control name | `rag-core` |

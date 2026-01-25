@@ -1,7 +1,7 @@
 -- Deploy schemas/rag/procedures/create_ivfflat_index to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-bot/rag-core
+-- requires: rag-core
 
 BEGIN;
 

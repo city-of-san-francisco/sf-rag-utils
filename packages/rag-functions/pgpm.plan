@@ -2,7 +2,7 @@
 %project=rag-functions
 %uri=rag-functions
 
-schemas/rag/procedures/export_collection_json 2026-01-25T01:00:00Z constructive <constructive@sf-bot> # add export_collection_json function
-schemas/rag/procedures/import_collection_json 2026-01-25T01:00:01Z constructive <constructive@sf-bot> # add import_collection_json function
-schemas/rag/procedures/search_similar 2026-01-25T01:00:02Z constructive <constructive@sf-bot> # add search_similar function
-schemas/rag/procedures/export_embeddings_csv 2026-01-25T01:00:03Z constructive <constructive@sf-bot> # add export_embeddings_csv function
+schemas/rag/procedures/export_collection_json 2026-01-25T01:00:00Z constructive <constructive@sf-ai> # add export_collection_json function
+schemas/rag/procedures/import_collection_json 2026-01-25T01:00:01Z constructive <constructive@sf-ai> # add import_collection_json function
+schemas/rag/procedures/search_similar 2026-01-25T01:00:02Z constructive <constructive@sf-ai> # add search_similar function
+schemas/rag/procedures/export_embeddings_csv 2026-01-25T01:00:03Z constructive <constructive@sf-ai> # add export_embeddings_csv function

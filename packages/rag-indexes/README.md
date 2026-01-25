@@ -3,18 +3,15 @@
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/city-of-san-francisco/license">
-    <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
-  </a>
-  <a href="https://www.npmjs.com/package/@sf-bot/rag-indexes">
-    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-indexes%2Fpackage.json"/>
-  </a>
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
-# @sf-bot/rag-indexes
+<p align="center" width="100%">
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+</p>
+
+# @sf-ai/rag-indexes
 
 RAG vector index helpers for HNSW and IVFFlat.
 
@@ -92,7 +89,7 @@ SELECT rag.drop_vector_index('idx_rag_embedding_hnsw_...');
 
 ## Dependencies
 
-- `@sf-bot/rag-core`
+- `@sf-ai/rag-core`
 
 ## License
 

@@ -3,18 +3,15 @@
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
-  </a>
-  <a href="https://github.com/city-of-san-francisco/license">
-    <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
-  </a>
-  <a href="https://www.npmjs.com/package/@sf-bot/rag-functions">
-    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-functions%2Fpackage.json"/>
-  </a>
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
 </p>
 
-# @sf-bot/rag-functions
+<p align="center" width="100%">
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+</p>
+
+# @sf-ai/rag-functions
 
 RAG functions for import, export, and vector search.
 
@@ -77,7 +74,7 @@ SELECT * FROM rag.export_embeddings_csv('collection-uuid', 'text-embedding-3-sma
 
 ## Dependencies
 
-- `@sf-bot/rag-core`
+- `@sf-ai/rag-core`
 
 ## License
 

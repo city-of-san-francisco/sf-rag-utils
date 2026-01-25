@@ -1,11 +1,24 @@
-# @sf-bot/rag-loader
+<p align="center" width="100%">
+  <img height="250" src="https://github.com/city-of-san-francisco/.github/blob/main/assets/logo.svg" />
+</p>
+
+<p align="center" width="100%">
+   <a href="https://github.com/city-of-san-francisco/license"><img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/></a>
+   <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml"><img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" /></a>
+</p>
+
+<p align="center" width="100%">
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+</p>
+
+# @sf-ai/rag-loader
 
 Lazy-loading RAG utilities for fetching and caching chunks from GitHub data repos.
 
 ## Installation
 
 ```bash
-pnpm add @sf-bot/rag-loader
+pnpm add @sf-ai/rag-loader
 ```
 
 ## Usage

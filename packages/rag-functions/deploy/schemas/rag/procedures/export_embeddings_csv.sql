@@ -1,7 +1,7 @@
 -- Deploy schemas/rag/procedures/export_embeddings_csv to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-bot/rag-core
+-- requires: rag-core
 
 BEGIN;
 

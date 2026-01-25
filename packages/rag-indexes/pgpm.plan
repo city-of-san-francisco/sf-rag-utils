@@ -2,6 +2,6 @@
 %project=rag-indexes
 %uri=rag-indexes
 
-schemas/rag/procedures/create_hnsw_index 2026-01-25T01:05:00Z constructive <constructive@sf-bot> # add create_hnsw_index function
-schemas/rag/procedures/create_ivfflat_index 2026-01-25T01:05:01Z constructive <constructive@sf-bot> # add create_ivfflat_index function
-schemas/rag/procedures/drop_vector_index 2026-01-25T01:05:02Z constructive <constructive@sf-bot> # add drop_vector_index and list_vector_indexes functions
+schemas/rag/procedures/create_hnsw_index 2026-01-25T01:05:00Z constructive <constructive@sf-ai> # add create_hnsw_index function
+schemas/rag/procedures/create_ivfflat_index 2026-01-25T01:05:01Z constructive <constructive@sf-ai> # add create_ivfflat_index function
+schemas/rag/procedures/drop_vector_index 2026-01-25T01:05:02Z constructive <constructive@sf-ai> # add drop_vector_index and list_vector_indexes functions
