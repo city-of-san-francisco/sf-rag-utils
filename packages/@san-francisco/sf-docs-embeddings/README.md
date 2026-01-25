@@ -56,4 +56,4 @@ SELECT * FROM rag.export_embeddings_csv('your-collection-id');
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)

@@ -50,4 +50,4 @@ pgpm deploy @sf-bot/rag-core
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)

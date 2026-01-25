@@ -65,4 +65,4 @@ SELECT * FROM rag.export_embeddings_csv('collection-uuid', 'text-embedding-3-sma
 
 ## License
 
-MIT
+[SF License](https://github.com/city-of-san-francisco/license)
