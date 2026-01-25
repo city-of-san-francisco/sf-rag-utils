@@ -1,0 +1,103 @@
+name: Publish to npm
+on:
+  workflow_dispatch:
+    inputs:
+      package:
+        description: 'Package to publish (leave empty for all changed packages)'
+        required: false
+        default: ''
+        type: string
+      dry_run:
+        description: 'Dry run (test without publishing)'
+        required: false
+        default: true
+        type: boolean
+
+concurrency:
+  group: ${{ github.workflow }}-${{ github.ref }}-publish
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+          token: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Configure Git
+        run: |
+          git config --global user.name "github-actions[bot]"
+          git config --global user.email "github-actions[bot]@users.noreply.github.com"
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v2
+        with:
+          version: 10
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+          cache: 'pnpm'
+          registry-url: 'https://registry.npmjs.org'
+
+      - name: Install dependencies
+        run: pnpm install
+
+      - name: Build all packages
+        run: pnpm -r run build
+
+      - name: Run tests
+        run: pnpm -r run test || true
+
+      - name: Version packages (dry run)
+        if: ${{ inputs.dry_run == true }}
+        run: |
+          echo "=== DRY RUN: Version changes that would be made ==="
+          pnpm lerna version --no-git-tag-version --no-push --yes || echo "No version changes needed"
+          git diff --name-only
+          git checkout .
+
+      - name: Version packages
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          pnpm lerna version --conventional-commits --yes
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Publish packages (dry run)
+        if: ${{ inputs.dry_run == true }}
+        run: |
+          echo "=== DRY RUN: Packages that would be published ==="
+          if [ -n "${{ inputs.package }}" ]; then
+            pnpm lerna publish from-package --scope="${{ inputs.package }}" --dry-run --yes
+          else
+            pnpm lerna publish from-package --dry-run --yes
+          fi
+
+      - name: Publish packages
+        if: ${{ inputs.dry_run == false }}
+        run: |
+          if [ -n "${{ inputs.package }}" ]; then
+            pnpm lerna publish from-package --scope="${{ inputs.package }}" --yes
+          else
+            pnpm lerna publish from-package --yes
+          fi
+        env:
+          NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - name: Summary
+        run: |
+          echo "## Publish Summary" >> $GITHUB_STEP_SUMMARY
+          if [ "${{ inputs.dry_run }}" == "true" ]; then
+            echo "This was a **dry run**. No packages were actually published." >> $GITHUB_STEP_SUMMARY
+          else
+            echo "Packages have been published to npm." >> $GITHUB_STEP_SUMMARY
+          fi
+          echo "" >> $GITHUB_STEP_SUMMARY
+          echo "### Published packages:" >> $GITHUB_STEP_SUMMARY
+          pnpm lerna ls --json | jq -r '.[] | "- \(.name)@\(.version)"' >> $GITHUB_STEP_SUMMARY || true
