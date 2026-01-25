@@ -23,20 +23,25 @@ afterEach(async () => {
 describe('rag index functions', () => {
   let collectionId: string;
   let modelId: string;
+  let testId: string;
 
   beforeEach(async () => {
-    // Setup model
+    // Generate unique test ID to avoid conflicts between tests
+    // (CREATE INDEX is DDL that may not rollback properly with savepoints)
+    testId = Math.random().toString(36).substring(2, 10);
+    
+    // Setup model with unique name
     const modelResult = await pg.query(`
       INSERT INTO rag.embedding_model (name, provider, dimensions)
-      VALUES ('index-test-model', 'test', 3)
+      VALUES ($1, 'test', 3)
       RETURNING id
-    `);
+    `, [`index-test-model-${testId}`]);
     modelId = modelResult.rows[0].id;
 
-    // Setup collection
+    // Setup collection with unique name
     const collResult = await pg.query(`
-      INSERT INTO rag.collection (name) VALUES ('index-test-collection') RETURNING id
-    `);
+      INSERT INTO rag.collection (name) VALUES ($1) RETURNING id
+    `, [`index-test-collection-${testId}`]);
     collectionId = collResult.rows[0].id;
 
     // Link model to collection
@@ -82,8 +87,8 @@ describe('rag index functions', () => {
 
     it('should create HNSW index with custom parameters', async () => {
       const result = await pg.query(`
-        SELECT rag.create_hnsw_index($1, 'index-test-model', 32, 128, 'l2') as index_name
-      `, [collectionId]);
+        SELECT rag.create_hnsw_index($1, $2, 32, 128, 'l2') as index_name
+      `, [collectionId, `index-test-model-${testId}`]);
 
       expect(result.rows[0].index_name).toContain('hnsw');
     });
@@ -113,8 +118,8 @@ describe('rag index functions', () => {
 
     it('should create IVFFlat index with custom lists', async () => {
       const result = await pg.query(`
-        SELECT rag.create_ivfflat_index($1, 'index-test-model', 50, 'ip') as index_name
-      `, [collectionId]);
+        SELECT rag.create_ivfflat_index($1, $2, 50, 'ip') as index_name
+      `, [collectionId, `index-test-model-${testId}`]);
 
       expect(result.rows[0].index_name).toContain('ivfflat');
     });
