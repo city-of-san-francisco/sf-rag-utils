@@ -9,11 +9,12 @@
     "lint": "next lint",
     "test": "echo 'No tests yet'"
   },
-  "dependencies": {
-    "@constructive-io/ui": "^0.1.0",
-    "@base-ui/react": "^1.0.0",
-    "@sf-ai/sdk": "workspace:*",
-    "lucide-react": "^0.400.0",
+    "dependencies": {
+      "@constructive-io/ui": "^0.1.0",
+      "@base-ui/react": "^1.0.0",
+      "@sf-ai/agentic-kit": "workspace:*",
+      "@sf-ai/sdk": "workspace:*",
+      "lucide-react": "^0.400.0",
     "next": "^15.3.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
