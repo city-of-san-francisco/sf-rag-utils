@@ -1,5 +1,5 @@
 {
-  "name": "@sf-ai/graphile-settings",
+  "name": "@constructive-io/settings",
   "version": "0.0.1",
   "description": "Shared PostGraphile v5 settings, presets, and plugins for Constructive",
   "type": "module",
@@ -20,11 +20,6 @@
       "import": "./dist/presets/index.js",
       "require": "./dist/presets/index.js",
       "types": "./dist/presets/index.d.ts"
-    },
-    "./codegen": {
-      "import": "./dist/codegen/index.js",
-      "require": "./dist/codegen/index.js",
-      "types": "./dist/codegen/index.d.ts"
     }
   },
     "scripts": {
