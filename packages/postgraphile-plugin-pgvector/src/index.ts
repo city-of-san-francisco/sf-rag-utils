@@ -33,8 +33,8 @@
  * ```
  */
 
-export { PgVectorPlugin, createPgVectorPlugin } from './plugin.js';
-export { PgVectorPreset } from './preset.js';
+export { PgVectorPlugin, createPgVectorPlugin } from './plugin';
+export { PgVectorPreset } from './preset';
 export {
   METRIC_OPERATORS,
   buildVectorSearchQuery,
@@ -43,10 +43,10 @@ export {
   formatVectorString,
   validateQueryVector,
   clampLimit,
-} from './sql.js';
+} from './sql';
 export type {
   VectorMetric,
   VectorCollectionConfig,
   PgVectorPluginOptions,
   VectorSearchResult,
-} from './types.js';
+} from './types';

@@ -2,15 +2,15 @@ import type { Pool, PoolClient } from 'pg';
 import type { DocumentNode } from 'graphql';
 import pgModule from 'pg';
 
-import { GraphQLTest } from './graphile-test.js';
-import { seed } from './seed/index.js';
-import type { SeedAdapter } from './seed/types.js';
+import { GraphQLTest } from './graphile-test';
+import { seed } from './seed';
+import type { SeedAdapter } from './seed/types';
 import type {
   GetConnectionsInput,
   GraphQLQueryOptions,
   GraphQLResponse,
   GraphQLTestContext,
-} from './types.js';
+} from './types';
 
 const unwrap = <T>(res: GraphQLResponse<T>): T => {
   if (res.errors?.length) {

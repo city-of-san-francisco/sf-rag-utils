@@ -4,8 +4,8 @@ import type { GraphileConfig } from 'graphile-config';
 import { makeSchema } from 'postgraphile';
 import { makePgService } from 'postgraphile/adaptors/pg';
 
-import { runGraphQLInContext } from './context.js';
-import type { GraphQLQueryOptions, GraphQLTestContext, GetConnectionsInput } from './types.js';
+import { runGraphQLInContext } from './context';
+import type { GraphQLQueryOptions, GraphQLTestContext, GetConnectionsInput } from './types';
 
 export interface GraphQLTestInput {
   input: GetConnectionsInput;

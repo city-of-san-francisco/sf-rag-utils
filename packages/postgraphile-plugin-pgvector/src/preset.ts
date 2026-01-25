@@ -5,8 +5,8 @@
  */
 
 import type { GraphileConfig } from 'graphile-config';
-import type { PgVectorPluginOptions } from './types.js';
-import { createPgVectorPlugin } from './plugin.js';
+import type { PgVectorPluginOptions } from './types';
+import { createPgVectorPlugin } from './plugin';
 
 /**
  * Creates a preset that includes the pgvector plugin with the given options.

@@ -58,9 +58,9 @@
  * - seed.compose([adapter1, adapter2]) - Compose multiple adapters
  */
 
-export * from './context.js';
-export * from './get-connections.js';
-export * from './graphile-test.js';
-export * from './types.js';
-export * from './seed/index.js';
-export { snapshot, prune, pruneDates, pruneIds, pruneUUIDs, pruneHashes, pruneIdArrays } from './utils.js';
+export * from './context';
+export * from './get-connections';
+export * from './graphile-test';
+export * from './types';
+export * from './seed';
+export { snapshot, prune, pruneDates, pruneIds, pruneUUIDs, pruneHashes, pruneIdArrays } from './utils';

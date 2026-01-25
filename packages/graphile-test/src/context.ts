@@ -3,7 +3,7 @@ import { print } from 'graphql';
 import type { Pool, PoolClient } from 'pg';
 import { grafast } from 'grafast';
 import type { GraphQLSchema } from 'graphql';
-import type { GetConnectionsInput } from './types.js';
+import type { GetConnectionsInput } from './types';
 
 interface PgSettings {
   [key: string]: string;

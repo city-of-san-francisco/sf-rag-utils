@@ -1,6 +1,6 @@
-import { compose, fn, sqlfile } from './adapters.js';
+import { compose, fn, sqlfile } from './adapters';
 
-export * from './types.js';
+export * from './types';
 
 export const seed = {
   sqlfile,

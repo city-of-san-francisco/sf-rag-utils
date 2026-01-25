@@ -6,7 +6,7 @@
  */
 
 import { sql, type SQL, compile as compileSql } from 'pg-sql2';
-import type { VectorMetric } from './types.js';
+import type { VectorMetric } from './types';
 
 export { compileSql };
 

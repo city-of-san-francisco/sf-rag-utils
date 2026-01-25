@@ -3,20 +3,26 @@
   "version": "0.1.0",
   "description": "PostGraphile v5 plugin for pgvector similarity search",
   "author": "Constructive <developers@constructive.io>",
-  "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
   "homepage": "https://github.com/city-of-san-francisco/SF-RAG-utils",
   "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
   "repository": {
     "type": "git",
     "url": "https://github.com/city-of-san-francisco/SF-RAG-utils"
   },
   "scripts": {
-    "build": "tsc",
-    "typecheck": "tsc --noEmit",
-    "test": "vitest run",
-    "test:watch": "vitest"
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "test": "jest",
+    "test:watch": "jest --watch"
   },
   "keywords": [
     "postgraphile",
@@ -39,8 +45,8 @@
     "@sf-rag/graphile-test": "workspace:*",
     "@constructive-io/settings": "workspace:*",
     "@types/node": "^25.0.3",
-    "typescript": "^5.9.3",
-    "vitest": "^4.0.18"
+    "makage": "0.1.10",
+    "typescript": "^5.9.3"
   },
   "peerDependencies": {
     "graphql": "^16.9.0",

@@ -1,6 +1,6 @@
 import { readFileSync } from 'fs';
 import { resolve } from 'path';
-import type { SeedAdapter, SeedContext } from './types.js';
+import type { SeedAdapter, SeedContext } from './types';
 
 export function sqlfile(files: string[], basePath?: string): SeedAdapter {
   return {

@@ -1,13 +1,8 @@
-import { describe, it, expect, beforeAll, afterAll, beforeEach, afterEach } from 'vitest';
-import { fileURLToPath } from 'url';
-import { dirname, join } from 'path';
+import { join } from 'path';
 import { getConnections, seed, type PgTestClient } from '@sf-rag/graphile-test';
 import type { GraphQLResponse } from '@sf-rag/graphile-test';
-import { PgVectorPreset } from '../preset.js';
+import { PgVectorPreset } from '../preset';
 import { ConstructivePreset } from '@constructive-io/settings';
-
-const __filename = fileURLToPath(import.meta.url);
-const __dirname = dirname(__filename);
 
 interface VectorSearchResult {
   vectorSearchDocument: Array<{
