@@ -6,8 +6,7 @@
   "homepage": "https://github.com/constructive-io/sf-bot",
   "license": "MIT",
   "publishConfig": {
-    "access": "public",
-    "directory": "dist"
+    "access": "public"
   },
   "repository": {
     "type": "git",
@@ -16,7 +15,17 @@
   "bugs": {
     "url": "https://github.com/constructive-io/sf-bot/issues"
   },
+  "files": [
+    "deploy",
+    "verify",
+    "revert",
+    "pgpm.plan",
+    "*.control",
+    "Makefile"
+  ],
   "scripts": {
+    "build": "true",
+    "clean": "true",
     "lint": "eslint . --fix",
     "test": "jest",
     "test:watch": "jest --watchAll"
