@@ -3,7 +3,7 @@
 
 BEGIN;
 
--- Placeholder migration for sf-bot package initialization
+-- Placeholder migration for sf-rag-utils package initialization
 SELECT 1;
 
 COMMIT;

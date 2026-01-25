@@ -1,7 +1,7 @@
 -- Deploy data/seed_collection to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-bot/rag-core
+-- requires: @sf-rag-utils/rag-core
 
 -- This is an example data package showing how to ship embeddings as migrations.
 -- In production, this would contain actual embeddings generated from SF documentation.

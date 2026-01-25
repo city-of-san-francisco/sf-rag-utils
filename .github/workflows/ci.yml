@@ -20,10 +20,10 @@ jobs:
       fail-fast: false
       matrix:
         package:
-          - sf-bot
-          - '@sf-bot/rag-core'
-          - '@sf-bot/rag-functions'
-          - '@sf-bot/rag-indexes'
+          - sf-rag-utils
+          - '@sf-rag-utils/rag-core'
+          - '@sf-rag-utils/rag-functions'
+          - '@sf-rag-utils/rag-indexes'
           - '@san-francisco/sf-docs-embeddings'
 
     env:

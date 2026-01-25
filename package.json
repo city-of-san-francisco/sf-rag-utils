@@ -1,11 +1,11 @@
 {
-  "name": "sf-bot",
+  "name": "sf-rag-utils",
   "version": "0.0.1",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "private": true,
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/sf-bot"
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
   },
   "license": "MIT",
   "publishConfig": {

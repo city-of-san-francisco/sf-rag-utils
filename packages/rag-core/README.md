@@ -3,18 +3,18 @@
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml">
-    <img height="20" src="https://github.com/city-of-san-francisco/sf-bot/actions/workflows/ci.yml/badge.svg" />
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml">
+    <img height="20" src="https://github.com/city-of-san-francisco/sf-rag-utils/actions/workflows/ci.yml/badge.svg" />
   </a>
   <a href="https://github.com/city-of-san-francisco/license">
     <img height="20" src="https://img.shields.io/badge/license-SF-blue.svg"/>
   </a>
-  <a href="https://www.npmjs.com/package/@sf-bot/rag-core">
-    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-bot?filename=packages%2Frag-core%2Fpackage.json"/>
+  <a href="https://www.npmjs.com/package/@sf-rag-utils/rag-core">
+    <img height="20" src="https://img.shields.io/github/package-json/v/city-of-san-francisco/sf-rag-utils?filename=packages%2Frag-core%2Fpackage.json"/>
   </a>
 </p>
 
-# @sf-bot/rag-core
+# @sf-rag-utils/rag-core
 
 Core RAG (Retrieval-Augmented Generation) schema with pgvector support for document embeddings.
 
@@ -56,7 +56,7 @@ Supported strategies: `semantic`, `fixed`, `sentence`, `paragraph`
 ## Installation
 
 ```bash
-pgpm deploy @sf-bot/rag-core
+pgpm deploy @sf-rag-utils/rag-core
 ```
 
 ## Requirements

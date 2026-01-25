@@ -1,5 +1,5 @@
 %syntax-version=1.0.0
-%project=sf-bot
-%uri=sf-bot
+%project=sf-rag-utils
+%uri=sf-rag-utils
 
 first-migration 2026-01-25T00:29:39Z constructive <constructive@5b0c196eeb62> # add first-migration

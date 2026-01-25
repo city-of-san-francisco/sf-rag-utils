@@ -1,0 +1,7 @@
+# sf-rag-utils extension
+comment = 'sf-rag-utils extension'
+default_version = '0.0.1'
+module_pathname = '$libdir/sf-rag-utils'
+requires = 'uuid-ossp,plpgsql'
+relocatable = false
+superuser = false

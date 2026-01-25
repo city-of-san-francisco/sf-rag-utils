@@ -11,7 +11,7 @@
   "registry": "https://registry.npmjs.org",
   "command": {
     "create": {
-      "homepage": "https://github.com/city-of-san-francisco/sf-bot",
+      "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
       "license": "SF",
       "access": "restricted"
     },

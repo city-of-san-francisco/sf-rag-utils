@@ -1,19 +1,19 @@
 {
-  "name": "@sf-bot/rag-indexes",
+  "name": "@sf-rag-utils/rag-indexes",
   "version": "0.0.5",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "RAG vector index helpers for HNSW and IVFFlat",
-  "homepage": "https://github.com/city-of-san-francisco/sf-bot",
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
   "license": "MIT",
   "publishConfig": {
     "access": "public"
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/city-of-san-francisco/sf-bot"
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
   },
   "bugs": {
-    "url": "https://github.com/city-of-san-francisco/sf-bot/issues"
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
   },
   "files": [
     "deploy",

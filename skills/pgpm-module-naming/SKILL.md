@@ -31,7 +31,7 @@ Defined in `package.json` as the `name` field. Used for npm distribution and the
 **Format:** `@scope/package-name` (scoped) or `package-name` (unscoped)
 
 **Examples:**
-- `@sf-bot/rag-core`
+- `@sf-rag-utils/rag-core`
 - `@san-francisco/sf-docs-embeddings`
 - `@pgpm/base32`
 
@@ -52,14 +52,14 @@ Defined by the `.control` filename and `%project=` in `pgpm.plan`. Used in Postg
 
 **1. pgpm install command:**
 ```bash
-pgpm install @sf-bot/rag-core @sf-bot/rag-functions @sf-bot/rag-indexes
+pgpm install @sf-rag-utils/rag-core @sf-rag-utils/rag-functions @sf-rag-utils/rag-indexes
 ```
 
 **2. package.json dependencies:**
 ```json
 {
   "dependencies": {
-    "@sf-bot/rag-core": "^0.0.3"
+    "@sf-rag-utils/rag-core": "^0.0.3"
   }
 }
 ```
@@ -134,7 +134,7 @@ For example, if your `.control` has `requires = 'pgpm-base32'`, pgpm knows to in
 ### Wrong: Using npm name in .control file
 ```sh
 # WRONG
-requires = '@sf-bot/rag-core'
+requires = '@sf-rag-utils/rag-core'
 
 # CORRECT
 requires = 'rag-core'
@@ -146,13 +146,13 @@ requires = 'rag-core'
 pgpm install rag-core
 
 # CORRECT
-pgpm install @sf-bot/rag-core
+pgpm install @sf-rag-utils/rag-core
 ```
 
 ### Wrong: Using npm name in SQL requires
 ```sql
 -- WRONG
--- requires: @sf-bot/rag-core
+-- requires: @sf-rag-utils/rag-core
 
 -- CORRECT
 -- requires: rag-core
@@ -162,9 +162,9 @@ pgpm install @sf-bot/rag-core
 
 | Context | Use | Example |
 |---------|-----|---------|
-| `pgpm install` | npm name | `@sf-bot/rag-core` |
-| `package.json` name | npm name | `@sf-bot/rag-core` |
-| `package.json` dependencies | npm name | `@sf-bot/rag-core` |
+| `pgpm install` | npm name | `@sf-rag-utils/rag-core` |
+| `package.json` name | npm name | `@sf-rag-utils/rag-core` |
+| `package.json` dependencies | npm name | `@sf-rag-utils/rag-core` |
 | `.control` requires | control name | `rag-core` |
 | SQL `-- requires:` | control name | `rag-core` |
 | `pgpm.plan` %project | control name | `rag-core` |

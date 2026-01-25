@@ -1,7 +1,7 @@
 -- Deploy schemas/rag/procedures/search_similar to pg
 -- made with <3 @ constructive.io
 
--- requires: @sf-bot/rag-core
+-- requires: @sf-rag-utils/rag-core
 
 BEGIN;
 
