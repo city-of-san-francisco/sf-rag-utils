@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Bot, Send, Trash2, User } from 'lucide-react';
 
+import { Markdown } from '../components/markdown';
 import { useAgent } from '../lib/ai/use-agent';
 
 export default function ChatPage() {
@@ -102,9 +103,13 @@ export default function ChatPage() {
                       : 'bg-primary text-primary-foreground'
                   }`}
                 >
-                  <p className="text-sm leading-relaxed whitespace-pre-wrap">
-                    {message.content}
-                  </p>
+                  {message.role === 'assistant' ? (
+                    <Markdown content={message.content} />
+                  ) : (
+                    <p className="text-sm leading-relaxed whitespace-pre-wrap">
+                      {message.content}
+                    </p>
+                  )}
                 </div>
                 <span className="text-xs text-muted-foreground">
                   {message.timestamp.toLocaleTimeString([], {
@@ -124,10 +129,8 @@ export default function ChatPage() {
               </div>
               <div className="flex max-w-[80%] flex-col gap-1">
                 <div className="rounded-2xl bg-card border border-border px-4 py-3 text-card-foreground">
-                  <p className="text-sm leading-relaxed whitespace-pre-wrap">
-                    {streamingContent}
-                    <span className="inline-block w-2 h-4 ml-1 bg-primary animate-pulse" />
-                  </p>
+                  <Markdown content={streamingContent} />
+                  <span className="inline-block w-2 h-4 bg-primary animate-pulse align-middle" />
                 </div>
               </div>
             </div>
