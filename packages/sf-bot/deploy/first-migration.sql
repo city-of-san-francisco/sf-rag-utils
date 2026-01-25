@@ -1,5 +1,9 @@
 -- Deploy: first-migration
 -- made with <3 @ constructive.io
 
+BEGIN;
 
--- Add your deployment SQL here
+-- Placeholder migration for sf-bot package initialization
+SELECT 1;
+
+COMMIT;
