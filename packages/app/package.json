@@ -1,6 +1,6 @@
 {
   "name": "@sf-ai/app",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -10,20 +10,20 @@
     "test": "echo 'No tests yet'"
   },
   "dependencies": {
-    "@constructive-io/ui": "^0.1.0",
     "@base-ui/react": "^1.0.0",
+    "@constructive-io/ui": "^0.1.0",
     "@sf-ai/sdk": "workspace:*",
     "lucide-react": "^0.400.0",
     "next": "^15.3.3",
     "react": "^19.1.0",
     "react-dom": "^19.1.0"
   },
-    "devDependencies": {
-      "@tailwindcss/postcss": "^4.1.8",
-      "@types/node": "^22.15.29",
-      "@types/react": "^19.1.6",
-      "@types/react-dom": "^19.1.5",
-      "tailwindcss": "^4.1.8",
-      "typescript": "^5.9.3"
-    }
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.8",
+    "@types/node": "^22.15.29",
+    "@types/react": "^19.1.6",
+    "@types/react-dom": "^19.1.5",
+    "tailwindcss": "^4.1.8",
+    "typescript": "^5.9.3"
+  }
 }
