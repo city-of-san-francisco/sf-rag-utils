@@ -1,26 +1,23 @@
 'use client';
 
-import { useState, useRef, useEffect } from 'react';
-import { Send, Bot, User } from 'lucide-react';
+import { useEffect, useRef, useState } from 'react';
+import { Bot, Send, Trash2, User } from 'lucide-react';
 
-interface Message {
-  id: string;
-  role: 'user' | 'assistant';
-  content: string;
-  timestamp: Date;
-}
+import { useAgent } from '../lib/ai/use-agent';
 
 export default function ChatPage() {
-  const [messages, setMessages] = useState<Message[]>([
-    {
-      id: '1',
-      role: 'assistant',
-      content: 'Hello! I\'m the SF AI Assistant. How can I help you today?',
-      timestamp: new Date(),
-    },
-  ]);
+  const {
+    messages,
+    state,
+    isLoading,
+    sendMessage,
+    clearMessages,
+    streamingContent,
+  } = useAgent({
+    model: 'llama3.2',
+  });
+
   const [input, setInput] = useState('');
-  const [isLoading, setIsLoading] = useState(false);
   const messagesEndRef = useRef<HTMLDivElement>(null);
 
   const scrollToBottom = () => {
@@ -29,48 +26,44 @@ export default function ChatPage() {
 
   useEffect(() => {
     scrollToBottom();
-  }, [messages]);
+  }, [messages, streamingContent]);
 
   const handleSubmit = async (e: React.FormEvent) => {
     e.preventDefault();
     if (!input.trim() || isLoading) return;
 
-    const userMessage: Message = {
-      id: Date.now().toString(),
-      role: 'user',
-      content: input.trim(),
-      timestamp: new Date(),
-    };
-
-    setMessages((prev) => [...prev, userMessage]);
+    const message = input.trim();
     setInput('');
-    setIsLoading(true);
-
-    // Simulate assistant response (replace with actual SDK call)
-    setTimeout(() => {
-      const assistantMessage: Message = {
-        id: (Date.now() + 1).toString(),
-        role: 'assistant',
-        content: `I received your message: "${userMessage.content}". This is a placeholder response. Connect the @sf-ai/sdk to enable real AI responses.`,
-        timestamp: new Date(),
-      };
-      setMessages((prev) => [...prev, assistantMessage]);
-      setIsLoading(false);
-    }, 1000);
+    await sendMessage(message);
   };
 
   return (
     <div className="flex flex-col h-screen bg-background">
       {/* Header */}
       <header className="border-b border-border px-6 py-4">
-        <div className="flex items-center gap-3">
-          <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary">
-            <Bot className="h-5 w-5 text-primary-foreground" />
+        <div className="flex items-center justify-between">
+          <div className="flex items-center gap-3">
+            <div className="flex h-10 w-10 items-center justify-center rounded-full bg-primary">
+              <Bot className="h-5 w-5 text-primary-foreground" />
+            </div>
+            <div>
+              <h1 className="text-lg font-semibold text-foreground">SF AI Assistant</h1>
+              <p className="text-sm text-muted-foreground">
+                {state === 'thinking' && 'Thinking...'}
+                {state === 'streaming' && 'Responding...'}
+                {state === 'idle' && 'Powered by @sf-ai/agentic-kit'}
+                {state === 'complete' && 'Ready'}
+                {state === 'error' && 'Error - Check Ollama connection'}
+              </p>
+            </div>
           </div>
-          <div>
-            <h1 className="text-lg font-semibold text-foreground">SF AI Assistant</h1>
-            <p className="text-sm text-muted-foreground">Powered by @sf-ai/sdk</p>
-          </div>
+          <button
+            onClick={clearMessages}
+            className="flex h-10 w-10 items-center justify-center rounded-lg text-muted-foreground hover:bg-secondary hover:text-foreground transition-colors"
+            title="Clear chat"
+          >
+            <Trash2 className="h-5 w-5" />
+          </button>
         </div>
       </header>
 
@@ -122,7 +115,26 @@ export default function ChatPage() {
               </div>
             </div>
           ))}
-          {isLoading && (
+
+          {/* Streaming response */}
+          {streamingContent && (
+            <div className="flex gap-4">
+              <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
+                <Bot className="h-4 w-4" />
+              </div>
+              <div className="flex max-w-[80%] flex-col gap-1">
+                <div className="rounded-2xl bg-card border border-border px-4 py-3 text-card-foreground">
+                  <p className="text-sm leading-relaxed whitespace-pre-wrap">
+                    {streamingContent}
+                    <span className="inline-block w-2 h-4 ml-1 bg-primary animate-pulse" />
+                  </p>
+                </div>
+              </div>
+            </div>
+          )}
+
+          {/* Loading indicator (when thinking, before streaming starts) */}
+          {isLoading && !streamingContent && (
             <div className="flex gap-4">
               <div className="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary text-primary-foreground">
                 <Bot className="h-4 w-4" />
@@ -136,6 +148,7 @@ export default function ChatPage() {
               </div>
             </div>
           )}
+
           <div ref={messagesEndRef} />
         </div>
       </main>

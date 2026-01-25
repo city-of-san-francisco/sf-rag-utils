@@ -1,0 +1,67 @@
+{
+  "name": "@sf-ai/agentic-kit",
+  "version": "0.1.0",
+  "description": "Flexible AI agent abstraction kit with pluggable providers",
+  "author": "City of San Francisco <opensource@sfgov.org>",
+  "license": "MIT",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+  },
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./esm/index.js",
+      "require": "./index.js"
+    },
+    "./ollama": {
+      "types": "./ollama.d.ts",
+      "import": "./esm/ollama.js",
+      "require": "./ollama.js"
+    }
+  },
+  "scripts": {
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "dev": "makage build --dev",
+    "test": "echo 'No tests yet'",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "cross-fetch": "^4.1.0"
+  },
+  "devDependencies": {
+    "makage": "0.1.9",
+    "typescript": "^5.9.3"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0"
+  },
+  "peerDependenciesMeta": {
+    "react": {
+      "optional": true
+    }
+  },
+  "keywords": [
+    "ai",
+    "agent",
+    "ollama",
+    "llama",
+    "streaming",
+    "chat",
+    "san-francisco"
+  ]
+}

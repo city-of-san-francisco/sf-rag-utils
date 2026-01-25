@@ -12,6 +12,7 @@
   "dependencies": {
     "@base-ui/react": "^1.0.0",
     "@constructive-io/ui": "^0.1.0",
+    "@sf-ai/agentic-kit": "workspace:*",
     "@sf-ai/sdk": "workspace:*",
     "lucide-react": "^0.400.0",
     "next": "^15.3.3",
