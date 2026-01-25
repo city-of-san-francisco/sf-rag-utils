@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/rag-functions",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "RAG functions for import, export, and vector search",
   "homepage": "https://github.com/constructive-io/sf-bot",
@@ -28,7 +28,7 @@
     "search"
   ],
   "devDependencies": {
-    "pgsql-test": "^2.18.15",
-    "makage": "0.1.9"
+    "makage": "0.1.9",
+    "pgsql-test": "^2.18.15"
   }
 }

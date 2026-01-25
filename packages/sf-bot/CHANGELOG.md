@@ -1,0 +1,10 @@
+# Change Log
+
+All notable changes to this project will be documented in this file.
+See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
+
+## 0.0.2 (2026-01-25)
+
+### Bug Fixes
+
+- Fix test failures in sf-bot, rag-functions, and rag-indexes ([582879c](https://github.com/city-of-san-francisco/sf-bot/commit/582879cf691840b787bf018ad86f1bd1fc649e17))

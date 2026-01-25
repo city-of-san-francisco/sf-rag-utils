@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/rag-indexes",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "RAG vector index helpers for HNSW and IVFFlat",
   "homepage": "https://github.com/constructive-io/sf-bot",
@@ -29,7 +29,7 @@
     "indexes"
   ],
   "devDependencies": {
-    "pgsql-test": "^2.18.15",
-    "makage": "0.1.9"
+    "makage": "0.1.9",
+    "pgsql-test": "^2.18.15"
   }
 }

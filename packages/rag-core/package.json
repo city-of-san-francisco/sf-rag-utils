@@ -1,6 +1,6 @@
 {
   "name": "@sf-bot/rag-core",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "author": "Dan Lynch <pyramation@gmail.com>",
   "description": "Core RAG schema with pgvector support for document embeddings",
   "homepage": "https://github.com/constructive-io/sf-bot",
@@ -28,7 +28,7 @@
     "postgresql"
   ],
   "devDependencies": {
-    "pgsql-test": "^2.18.15",
-    "makage": "0.1.9"
+    "makage": "0.1.9",
+    "pgsql-test": "^2.18.15"
   }
 }
