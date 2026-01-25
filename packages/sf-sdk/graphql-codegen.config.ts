@@ -5,12 +5,11 @@ export default defineConfig({
     default: {
       db: {
         pgpm: {
-          modulePath: '@sf-ai/rag-core',
+          modulePath: '../rag-core',
         },
         schemas: ['rag'],
       },
-      output: './src/generated',
-      reactQuery: true,
+      output: './src/generated/orm',
       orm: true,
       tables: {
         include: ['*'],
