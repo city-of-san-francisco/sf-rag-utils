@@ -3,7 +3,7 @@
 import { useCallback, useRef, useState } from 'react';
 
 import type { AgentState, Message, StreamCallbacks } from '@sf-ai/agentic-kit';
-import { createOllamaKit } from '@sf-ai/agentic-kit';
+import { createRAGKit } from '@sf-ai/agentic-kit';
 
 export interface ChatMessage {
   id: string;
@@ -16,6 +16,8 @@ export interface UseAgentOptions {
   baseUrl?: string;
   model?: string;
   systemPrompt?: string;
+  ragEnabled?: boolean;
+  databaseUrl?: string;
 }
 
 export interface UseAgentReturn {
@@ -30,7 +32,7 @@ export interface UseAgentReturn {
 const defaultSystemPrompt = `You are the SF AI Assistant, a helpful assistant for the City of San Francisco. You help users with questions about city services, information, and general assistance. Be concise, helpful, and friendly.`;
 
 export function useAgent(options: UseAgentOptions = {}): UseAgentReturn {
-  const { baseUrl, model, systemPrompt = defaultSystemPrompt } = options;
+  const { baseUrl, model, systemPrompt = defaultSystemPrompt, ragEnabled, databaseUrl } = options;
 
   const [messages, setMessages] = useState<ChatMessage[]>([
     {
@@ -43,7 +45,12 @@ export function useAgent(options: UseAgentOptions = {}): UseAgentReturn {
   const [state, setState] = useState<AgentState>('idle');
   const [streamingContent, setStreamingContent] = useState('');
 
-  const kitRef = useRef(createOllamaKit({ baseUrl, defaultModel: model }));
+  const kitRef = useRef(createRAGKit({
+    ragEnabled,
+    databaseUrl,
+    ollamaHost: baseUrl,
+    chatModel: model,
+  }));
 
   const sendMessage = useCallback(
     async (content: string) => {

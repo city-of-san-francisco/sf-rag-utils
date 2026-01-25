@@ -259,17 +259,64 @@ kit.addProvider(ragAdapter);
 kit.setProvider('sf-rag');
 ```
 
+## RAG Mode (Retrieval-Augmented Generation)
+
+The app supports RAG mode for contextual AI responses based on a knowledge base stored in PostgreSQL with pgvector.
+
+### Quick Start with RAG
+
+```bash
+# 1. Set up the RAG database
+./scripts/setup-rag-database.sh
+
+# 2. Seed documents with embeddings
+./scripts/seed-embeddings.sh ./path/to/documents
+
+# 3. Check RAG status
+./scripts/check-rag-status.sh
+
+# 4. Configure environment
+cp .env.example .env.local
+# Edit .env.local with your settings
+
+# 5. Start the app
+pnpm dev
+```
+
+### RAG Environment Variables
+
+| Variable | Default | Description |
+|----------|---------|-------------|
+| `RAG_ENABLED` | `true` (if `RAG_DATABASE_URL` set) | Enable RAG context retrieval |
+| `RAG_DATABASE_URL` | - | PostgreSQL connection string |
+| `OLLAMA_HOST` | `http://localhost:11434` | Ollama server URL |
+| `RAG_EMBEDDING_MODEL` | `nomic-embed-text` | Model for embeddings |
+| `RAG_CHAT_MODEL` | `llama3.2` | Model for chat |
+| `RAG_SIMILARITY_THRESHOLD` | `0.5` | Minimum similarity score |
+| `RAG_CONTEXT_LIMIT` | `5` | Max chunks to retrieve |
+| `RAG_SCHEMA` | `intelligence` | PostgreSQL schema |
+
+### Disabling RAG
+
+To use direct Ollama without RAG context:
+
+```bash
+RAG_ENABLED=false
+```
+
 ## Environment Variables
 
-Create a `.env.local` file for configuration:
+Create a `.env.local` file for configuration (see `.env.example`):
 
 ```env
-# Ollama configuration
-NEXT_PUBLIC_OLLAMA_URL=http://localhost:11434
-NEXT_PUBLIC_DEFAULT_MODEL=llama3.2
+# RAG Configuration
+RAG_ENABLED=true
+RAG_DATABASE_URL=postgres://postgres:postgres@localhost:5432/rag_dev
 
-# For custom backends
-NEXT_PUBLIC_API_ENDPOINT=http://localhost:5000/graphql
+# Ollama configuration
+OLLAMA_HOST=http://localhost:11434
+RAG_CHAT_MODEL=llama3.2
+RAG_EMBEDDING_MODEL=nomic-embed-text
 ```
 
 ## Available Scripts
@@ -279,6 +326,11 @@ pnpm dev      # Start development server
 pnpm build    # Build for production
 pnpm start    # Start production server
 pnpm lint     # Run ESLint
+
+# RAG Scripts
+./scripts/setup-rag-database.sh      # Set up PostgreSQL with pgvector
+./scripts/seed-embeddings.sh <dir>   # Seed documents from directory
+./scripts/check-rag-status.sh        # Check RAG infrastructure status
 ```
 
 ## Project Structure
