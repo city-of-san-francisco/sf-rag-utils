@@ -1,6 +1,6 @@
 import { join } from 'path';
-import { getConnections, seed, type PgTestClient } from '@sf-rag/graphile-test';
-import type { GraphQLResponse } from '@sf-rag/graphile-test';
+import { getConnections, seed } from '@sf-rag/graphile-test';
+import type { PgTestClient, GraphQLResponse } from '@sf-rag/graphile-test';
 import { PgVectorPreset } from '../preset';
 import { ConstructivePreset } from '@constructive-io/settings';
 
