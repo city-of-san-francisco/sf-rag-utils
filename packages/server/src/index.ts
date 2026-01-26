@@ -13,7 +13,7 @@ import {
   printValidationError,
 } from './validate-database.js';
 
-const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5432;
+const SERVER_PORT = process.env.SERVER_PORT ? parseInt(process.env.SERVER_PORT, 10) : 5433;
 
 // Use pg-env to get PostgreSQL configuration from environment variables
 const pgConfig = getPgEnvOptions();
@@ -51,7 +51,7 @@ const preset: GraphileConfig.Preset = {
     }),
   ],
   grafserv: {
-    port: PORT,
+    port: SERVER_PORT,
     graphqlPath: '/graphql',
     graphiqlPath: '/graphiql',
     websockets: true,
@@ -86,10 +86,10 @@ async function main() {
 
   await serv.addTo(app, server);
 
-  server.listen(PORT, () => {
-    console.log(`PostGraphile v5 server listening at http://localhost:${PORT}`);
-    console.log(`GraphQL endpoint: http://localhost:${PORT}/graphql`);
-    console.log(`GraphiQL: http://localhost:${PORT}/graphiql`);
+  server.listen(SERVER_PORT, () => {
+    console.log(`PostGraphile v5 server listening at http://localhost:${SERVER_PORT}`);
+    console.log(`GraphQL endpoint: http://localhost:${SERVER_PORT}/graphql`);
+    console.log(`GraphiQL: http://localhost:${SERVER_PORT}/graphiql`);
     console.log(`Database: ${database}`);
     console.log(`Schemas: ${SCHEMAS.join(', ')}`);
   });
