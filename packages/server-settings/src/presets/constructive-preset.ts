@@ -1,12 +1,12 @@
 import type { GraphileConfig } from 'graphile-config';
 import { PostGraphileConnectionFilterPreset } from 'postgraphile-plugin-connection-filter';
-import { MinimalPreset } from '../plugins/minimal-preset.js';
-import { InflektPreset } from '../plugins/custom-inflector.js';
-import { ConflictDetectorPreset } from '../plugins/conflict-detector.js';
-import { InflectorLoggerPreset } from '../plugins/inflector-logger.js';
-import { NoUniqueLookupPreset } from '../plugins/primary-key-only.js';
-import { EnableAllFilterColumnsPreset } from '../plugins/enable-all-filter-columns.js';
-import { ManyToManyOptInPreset } from '../plugins/many-to-many-preset.js';
+import { MinimalPreset } from '../plugins/minimal-preset';
+import { InflektPreset } from '../plugins/custom-inflector';
+import { ConflictDetectorPreset } from '../plugins/conflict-detector';
+import { InflectorLoggerPreset } from '../plugins/inflector-logger';
+import { NoUniqueLookupPreset } from '../plugins/primary-key-only';
+import { EnableAllFilterColumnsPreset } from '../plugins/enable-all-filter-columns';
+import { ManyToManyOptInPreset } from '../plugins/many-to-many-preset';
 
 /**
  * Constructive PostGraphile v5 Preset

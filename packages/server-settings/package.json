@@ -2,31 +2,23 @@
   "name": "@constructive-io/settings",
   "version": "0.0.1",
   "description": "Shared PostGraphile v5 settings, presets, and plugins for Constructive",
-  "type": "module",
-  "main": "dist/index.js",
-  "types": "dist/index.d.ts",
-  "exports": {
-    ".": {
-      "import": "./dist/index.js",
-      "require": "./dist/index.js",
-      "types": "./dist/index.d.ts"
-    },
-    "./plugins": {
-      "import": "./dist/plugins/index.js",
-      "require": "./dist/plugins/index.js",
-      "types": "./dist/plugins/index.d.ts"
-    },
-    "./presets": {
-      "import": "./dist/presets/index.js",
-      "require": "./dist/presets/index.js",
-      "types": "./dist/presets/index.d.ts"
-    }
+  "author": "Constructive <developers@constructive.io>",
+    "main": "dist/index.js",
+    "module": "dist/esm/index.js",
+    "types": "dist/index.d.ts",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
   },
-    "scripts": {
-      "build": "tsc",
-      "typecheck": "tsc --noEmit",
-      "test": "echo 'No tests'"
-    },
+  "scripts": {
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "typecheck": "tsc --noEmit",
+    "test": "echo 'No tests'"
+  },
   "keywords": [
     "postgraphile",
     "graphql",
@@ -34,8 +26,6 @@
     "settings",
     "presets"
   ],
-  "author": "Constructive <developers@constructive.io>",
-  "license": "MIT",
   "dependencies": {
     "@graphile-contrib/pg-many-to-many": "2.0.0-rc.1",
     "graphile-build": "^5.0.0-rc.3",
@@ -47,6 +37,7 @@
   },
   "devDependencies": {
     "@types/node": "^22.19.1",
+    "makage": "0.1.10",
     "typescript": "^5.7.0"
   },
   "engines": {
