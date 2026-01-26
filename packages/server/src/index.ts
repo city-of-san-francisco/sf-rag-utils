@@ -13,7 +13,7 @@ import {
   printValidationError,
 } from './validate-database.js';
 
-const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5433;
+const PORT = process.env.PORT ? parseInt(process.env.PORT, 10) : 5432;
 
 // Use pg-env to get PostgreSQL configuration from environment variables
 const pgConfig = getPgEnvOptions();

@@ -37,7 +37,7 @@ This starts a PostgreSQL 17 container with default settings:
 ### Start with Custom Options
 
 ```bash
-pgpm docker start --port 5433 --name my-postgres
+pgpm docker start --port 5432 --name my-postgres
 ```
 
 ### Recreate Container (Fresh Database)
@@ -107,7 +107,7 @@ pgpm env pnpm test
 pgpm docker start --name main-db
 
 # Start test database on different port
-pgpm docker start --name test-db --port 5433
+pgpm docker start --name test-db --port 5432
 ```
 
 ## PostgreSQL Version
