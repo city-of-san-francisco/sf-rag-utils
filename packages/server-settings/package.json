@@ -3,9 +3,9 @@
   "version": "0.0.1",
   "description": "Shared PostGraphile v5 settings, presets, and plugins for Constructive",
   "author": "Constructive <developers@constructive.io>",
-    "main": "dist/index.js",
-    "module": "dist/esm/index.js",
-    "types": "dist/index.d.ts",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
   "license": "MIT",
   "publishConfig": {
     "access": "public",
