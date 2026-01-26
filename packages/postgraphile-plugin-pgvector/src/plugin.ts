@@ -17,14 +17,14 @@ import {
   GraphQLEnumType,
   GraphQLBoolean,
 } from 'graphql';
-import type { PgVectorPluginOptions, VectorCollectionConfig, VectorMetric } from './types.js';
+import type { PgVectorPluginOptions, VectorCollectionConfig, VectorMetric } from './types';
 import {
   buildVectorSearchQuery,
   formatVectorString,
   validateQueryVector,
   clampLimit,
   compileSql,
-} from './sql.js';
+} from './sql';
 
 declare module 'graphile-config' {
   interface GrafastOptions {

@@ -1,0 +1,59 @@
+{
+  "name": "@sf-rag/graphile-test",
+  "version": "0.0.1",
+  "description": "PostGraphile v5 Testing Utilities - GraphQL integration testing with isolated databases",
+  "author": "City of San Francisco",
+  "main": "index.js",
+  "module": "esm/index.js",
+  "types": "index.d.ts",
+  "homepage": "https://github.com/city-of-san-francisco/sf-rag-utils",
+  "license": "MIT",
+  "publishConfig": {
+    "access": "public",
+    "directory": "dist"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils"
+  },
+  "bugs": {
+    "url": "https://github.com/city-of-san-francisco/sf-rag-utils/issues"
+  },
+  "scripts": {
+    "copy": "makage assets",
+    "clean": "makage clean",
+    "prepublishOnly": "npm run build",
+    "build": "makage build",
+    "test": "echo 'No tests yet'",
+    "test:watch": "echo 'No tests yet'"
+  },
+  "keywords": [
+    "testing",
+    "graphql",
+    "graphile",
+    "postgraphile",
+    "v5",
+    "postgresql",
+    "test"
+  ],
+  "dependencies": {
+    "grafast": "^1.0.0-rc.4",
+    "graphile-build": "^5.0.0-rc.3",
+    "graphile-build-pg": "^5.0.0-rc.3",
+    "graphile-config": "1.0.0-rc.3",
+    "pg": "^8.17.1",
+    "postgraphile": "^5.0.0-rc.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.19.1",
+    "@types/pg": "^8.16.0",
+    "makage": "0.1.10",
+    "typescript": "^5.7.0"
+  },
+  "peerDependencies": {
+    "graphql": "^16.0.0"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

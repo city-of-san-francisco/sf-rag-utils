@@ -5,4 +5,4 @@
  * for common use cases.
  */
 
-export { ConstructivePreset } from './constructive-preset.js';
+export { ConstructivePreset } from './constructive-preset';

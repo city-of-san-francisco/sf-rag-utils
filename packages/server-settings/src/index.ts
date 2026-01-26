@@ -21,7 +21,7 @@
  */
 
 // Main preset
-export { ConstructivePreset } from './presets/constructive-preset.js';
+export { ConstructivePreset } from './presets/constructive-preset';
 
 // Re-export all plugins for convenience
-export * from './plugins/index.js';
+export * from './plugins/index';
