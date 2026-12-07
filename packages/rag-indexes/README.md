@@ -9,7 +9,7 @@
 </p>
 
 <p align="center" width="100%">
-  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for the City of San Francisco.</a>
+  <a href="https://github.com/city-of-san-francisco/sf-rag-utils">A pgpm workspace for building agentic, database-driven AI applications for San Francisco Data.</a>
 </p>
 
 # @sf-ai/rag-indexes
