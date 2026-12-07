@@ -2,7 +2,7 @@
   "name": "@sf-ai/sdk",
   "version": "0.2.1",
   "description": "Type-safe SDK for the San Francisco database with GraphQL codegen",
-  "author": "City of San Francisco <opensource@sfgov.org>",
+  "author": "San Francisco Data",
   "license": "MIT",
   "main": "index.js",
   "module": "esm/index.js",

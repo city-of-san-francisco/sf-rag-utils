@@ -27,7 +27,7 @@ export interface UseAgentReturn {
   streamingContent: string;
 }
 
-const defaultSystemPrompt = `You are the SF AI Assistant, a helpful assistant for the City of San Francisco. You help users with questions about city services, information, and general assistance. Be concise, helpful, and friendly.`;
+const defaultSystemPrompt = `You are the SF AI Assistant, a helpful assistant for San Francisco Data. You help users with questions about San Francisco civic data, services, information, and general assistance. Be concise, helpful, and friendly.`;
 
 export function useAgent(options: UseAgentOptions = {}): UseAgentReturn {
   const { baseUrl, model, systemPrompt = defaultSystemPrompt } = options;

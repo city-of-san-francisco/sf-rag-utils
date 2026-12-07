@@ -2,7 +2,7 @@
   "name": "@sf-rag/graphile-test",
   "version": "0.0.1",
   "description": "PostGraphile v5 Testing Utilities - GraphQL integration testing with isolated databases",
-  "author": "City of San Francisco",
+  "author": "San Francisco Data",
   "main": "index.js",
   "module": "esm/index.js",
   "types": "index.d.ts",
